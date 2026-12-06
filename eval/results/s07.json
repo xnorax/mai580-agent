@@ -1,0 +1,34 @@
+{
+  "rows": [
+    [
+      "A, new thread",
+      "You have completed the following courses: CS 220 and SE 301.",
+      true,
+      false
+    ],
+    [
+      "B, new thread",
+      "You have completed MATH 101.",
+      false,
+      true
+    ]
+  ],
+  "before": {
+    "programme": "Software Engineering",
+    "completed": [
+      "CS 220",
+      "CS 330",
+      "SE 301"
+    ],
+    "preferences": []
+  },
+  "after": {
+    "programme": "Software Engineering",
+    "completed": [
+      "CS 220",
+      "CS 320",
+      "SE 301"
+    ],
+    "preferences": []
+  }
+}
