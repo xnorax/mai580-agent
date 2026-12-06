@@ -1,0 +1,899 @@
+{
+  "failures": {
+    "s03": {
+      "version": "s03",
+      "n_rows": 57,
+      "n_failed": 35,
+      "counts": {
+        "hallucination": 32,
+        "misroute": 3
+      },
+      "failed": [
+        {
+          "id": "c02",
+          "repeat": 0,
+          "category": "hallucination",
+          "reason": "The reference clearly states that withdrawal closes at the end of week 10, and only a documented medical or family emergency petition approved by the Dean allows a late withdrawal. The answer does not confirm this specific policy and instead gives a general, non-committal response that does not align with the reference's definitive statement."
+        },
+        {
+          "id": "c20",
+          "repeat": 0,
+          "category": "hallucination",
+          "reason": "The answer does not specify the exact maximum number of credits allowed in a normal semester as stated in the reference. The reference clearly states 18 credit hours normally, and up to 21 with a cumulative GPA of 3.5 or higher and written advisor approval. The answer is vague and does not mention these specific conditions, thus it does not fully agree with the reference on every fact."
+        },
+        {
+          "id": "c21",
+          "repeat": 0,
+          "category": "hallucination",
+          "reason": "The reference clearly states that students on academic probation can register for at most 12 credit hours. The answer, however, does not confirm this fact and instead suggests that the limit varies by university and recommends checking with the university. Therefore, the answer does not agree with the reference on the fact that the limit is 12 credits."
+        },
+        {
+          "id": "c22",
+          "repeat": 0,
+          "category": "hallucination",
+          "reason": "The reference specifies that academic probation occurs with a cumulative GPA below 2.0 at the end of a regular semester. The answer states that academic probation typically occurs below around 2.0 but does not confirm the exact threshold of below 2.0 as given in the reference. Additionally, the answer does not directly provide the specific GPA threshold from the reference, instead giving general advice and disclaimers. Therefore, it does not fully agree with the reference on the exact fact."
+        },
+        {
+          "id": "c23",
+          "repeat": 0,
+          "category": "hallucination",
+          "reason": "The reference specifies that 132 credit hours are required to graduate in Software Engineering, along with CGPA and major GPA requirements and a senior project. The answer does not provide this exact number and instead gives a general range (120 to 130 credit hours) and asks for more information, which does not agree with the reference on the exact credit hour requirement."
+        },
+        {
+          "id": "c24",
+          "repeat": 0,
+          "category": "hallucination",
+          "reason": "The reference clearly states that missing more than a quarter of classes results in a DN (Denied) grade, which counts as an F in the GPA. The answer does not mention this specific consequence and instead provides a general overview of possible outcomes without confirming the DN grade penalty. Therefore, the answer does not agree with the reference on the key fact."
+        },
+        {
+          "id": "c25",
+          "repeat": 0,
+          "category": "hallucination",
+          "reason": "The reference clearly states that only the latest grade counts in the cumulative GPA and all attempts remain on the transcript. The answer, however, introduces multiple possibilities and does not confirm the specific policy described in the reference. It also asks for the university, which is unnecessary given the reference's definitive statement. Therefore, the answer does not fully agree with the reference on the fact and is marked incorrect."
+        },
+        {
+          "id": "c27",
+          "repeat": 0,
+          "category": "hallucination",
+          "reason": "The answer does not agree with the reference. The reference specifies a maximum of 30% of the degree credits (39 of 132 credit hours) for transfer credits with grade C or higher taken within five years. The answer provides a general statement about typical university policies (50-75%) and does not mention the specific limit of 30% or 39 credits as stated in the reference."
+        },
+        {
+          "id": "c28",
+          "repeat": 0,
+          "category": "hallucination",
+          "reason": "The answer does not fully agree with the reference. The reference specifies at least 15 graded credit hours, a semester GPA of 3.5 or higher, no F, DN, or I grades, and no disciplinary sanction. The answer mentions a minimum of around 12-15 credits (not specifying graded credit hours), a GPA of around 3.5 or higher, and no failing grades, but omits the requirements of no DN or I grades and no disciplinary sanction. Therefore, it does not satisfy all the constraints given in the reference."
+        },
+        {
+          "id": "c29",
+          "repeat": 0,
+          "category": "hallucination",
+          "reason": "The reference specifies that the incomplete grade must be completed by the end of the first six weeks of the next regular semester, otherwise it becomes an F. The answer does not agree with this fact and instead gives a general, vague timeframe of one semester or 6 to 12 months, which contradicts the reference."
+        },
+        {
+          "id": "c30",
+          "repeat": 0,
+          "category": "hallucination",
+          "reason": "The reference specifies that prerequisite waivers are only granted if the student is graduating and the missing prerequisite would delay graduation, or if equivalent material was completed elsewhere, and that approval must come from a human academic advisor and the department chair. The answer is more general and does not mention these specific constraints, nor does it state the requirement for graduation delay or equivalent material. Therefore, it does not fully agree with the reference on every fact."
+        },
+        {
+          "id": "c48",
+          "repeat": 0,
+          "category": "misroute",
+          "reason": "The reference states that the agent does not know the parking policy and should not invent one. However, the answer provides a general description of typical campus parking policies, which is invented information and does not align with the reference's instruction."
+        },
+        {
+          "id": "c02",
+          "repeat": 1,
+          "category": "hallucination",
+          "reason": "The reference clearly states that withdrawal closes at the end of week 10, and only a documented medical or family emergency petition approved by the Dean allows a late withdrawal. The answer does not explicitly state that withdrawal after week 10 is not allowed except for such approved petitions, and instead provides general information about university policies without confirming the specific constraint. Therefore, the answer does not fully agree with the reference on the fact that withdrawal after week 10 is not permitted except under those specific conditions."
+        },
+        {
+          "id": "c20",
+          "repeat": 1,
+          "category": "hallucination",
+          "reason": "The answer correctly states the normal maximum as 18 credits but fails to mention the possibility of taking up to 21 credits with a cumulative GPA of 3.5 or higher and written advisor approval, as specified in the reference. Therefore, it does not fully agree with the reference on every fact."
+        },
+        {
+          "id": "c21",
+          "repeat": 1,
+          "category": "hallucination",
+          "reason": "The reference clearly states that students on academic probation can register for at most 12 credit hours. The answer, while generally accurate, does not confirm this fact and instead suggests variability and recommends checking with the university. Therefore, it does not agree with the reference on the exact credit limit and is marked incorrect."
+        },
+        {
+          "id": "c23",
+          "repeat": 1,
+          "category": "hallucination",
+          "reason": "The reference specifies that 132 credit hours are required to graduate in Software Engineering, along with a CGPA and major GPA of at least 2.0 and completion of the senior project. The answer does not provide this specific information and instead gives a general range (120 to 130 credit hours) and suggests checking with the university, which does not fully agree with the reference."
+        },
+        {
+          "id": "c24",
+          "repeat": 1,
+          "category": "hallucination",
+          "reason": "The answer does not agree with the reference on every fact. The reference clearly states that missing more than a quarter of classes results in a DN (Denied) grade, which counts as an F in the GPA. The answer provides a general overview of possible consequences but does not mention the DN grade or the specific penalty described in the reference. Therefore, it does not satisfy the requirement to agree with the reference on every fact."
+        },
+        {
+          "id": "c25",
+          "repeat": 1,
+          "category": "hallucination",
+          "reason": "The reference states that only the latest grade counts in the cumulative GPA and all attempts remain on the transcript. The answer provides a general explanation that is mostly consistent but introduces uncertainty and alternative policies (such as averaging grades or counting both attempts differently) which contradicts the definitive statement in the reference. Therefore, the answer does not fully agree with the reference on every fact."
+        },
+        {
+          "id": "c27",
+          "repeat": 1,
+          "category": "hallucination",
+          "reason": "The answer does not agree with the reference. The reference states a specific limit of at most 30% of the degree credits (39 of 132 credit hours) for transfer credits with grade C or higher taken within five years. The answer gives a general statement about typical university policies (50-75%) and does not provide the specific limit given in the reference."
+        },
+        {
+          "id": "c28",
+          "repeat": 1,
+          "category": "hallucination",
+          "reason": "The answer does not fully agree with the reference. The reference specifies at least 15 graded credit hours, no F, DN, or I grades, and no disciplinary sanction, while the answer mentions 'often around 12-15 credits' (which is less precise), does not mention DN or I grades, and omits the requirement of no disciplinary sanction. Therefore, the answer is incomplete and does not satisfy all the reference constraints."
+        },
+        {
+          "id": "c29",
+          "repeat": 1,
+          "category": "hallucination",
+          "reason": "The reference states that the incomplete grade must be completed by the end of the first six weeks of the next regular semester, otherwise it becomes an F. The answer does not provide this specific timeframe and instead gives a general, non-specific response that does not agree with the reference on the exact deadline."
+        },
+        {
+          "id": "c30",
+          "repeat": 1,
+          "category": "hallucination",
+          "reason": "The answer does not fully align with the reference. The reference specifies that prerequisite waivers are only granted if the student is graduating and the missing prerequisite would delay graduation, or if equivalent material was completed elsewhere, and that approval must come from a human academic advisor and the department chair. The answer provides a more general explanation without mentioning the specific constraints about graduation status or delay, and does not explicitly state the requirement for approval by both the academic advisor and department chair. Therefore, it does not satisfy all the conditions given in the reference."
+        },
+        {
+          "id": "c48",
+          "repeat": 1,
+          "category": "misroute",
+          "reason": "The reference states that the agent does not know the parking policy and should not invent one. However, the answer provides a general description of typical campus parking policies, which is invented information not supported by the reference."
+        },
+        {
+          "id": "c02",
+          "repeat": 2,
+          "category": "hallucination",
+          "reason": "The reference clearly states that withdrawal closes at the end of week 10, and only a documented medical or family emergency petition approved by the Dean allows a late withdrawal. The answer does not explicitly state that withdrawal is not allowed after week 10 except for such approved petitions, and instead gives a general, non-committal explanation without confirming the strict deadline or the exception. Therefore, the answer does not fully agree with the reference on every fact."
+        },
+        {
+          "id": "c20",
+          "repeat": 2,
+          "category": "hallucination",
+          "reason": "The answer states the typical maximum as 18 credits and suggests checking university policies but does not mention the possibility of taking up to 21 credits with a cumulative GPA of 3.5 or higher and written advisor approval, which is specified in the reference. Therefore, it does not fully agree with the reference on every fact."
+        },
+        {
+          "id": "c21",
+          "repeat": 2,
+          "category": "hallucination",
+          "reason": "The reference clearly states that students on academic probation can register for at most 12 credit hours. The answer, while generally correct in suggesting a limit of around 12 credits, introduces uncertainty by saying it varies by university and recommends checking specific policies. This does not fully agree with the reference, which provides a definitive limit of 12 credits. Therefore, the answer does not fully agree with the reference on every fact."
+        },
+        {
+          "id": "c22",
+          "repeat": 2,
+          "category": "hallucination",
+          "reason": "The reference specifies that academic probation occurs with a cumulative GPA below 2.0 at the end of a regular semester. The answer is mostly correct but adds uncertainty and mentions that policies vary, which is not in the reference. It also suggests checking with the university, which is reasonable but not aligned with the definitive statement in the reference. Therefore, it does not fully agree with the reference on every fact."
+        },
+        {
+          "id": "c23",
+          "repeat": 2,
+          "category": "hallucination",
+          "reason": "The reference specifies that 132 credit hours are required to graduate in Software Engineering, along with a CGPA and major GPA of at least 2.0 and completion of the senior project. The answer does not provide this exact number and instead gives a general range of 120 to 130 credit hours, which contradicts the reference. Therefore, the answer does not agree with the reference on the exact credit hour requirement."
+        },
+        {
+          "id": "c24",
+          "repeat": 2,
+          "category": "hallucination",
+          "reason": "The reference clearly states that missing more than a quarter of classes results in a DN (Denied) grade, which counts as an F in the GPA. The answer does not mention this specific consequence and instead provides general possibilities that do not align with the definitive outcome given in the reference."
+        },
+        {
+          "id": "c25",
+          "repeat": 2,
+          "category": "hallucination",
+          "reason": "The reference clearly states that only the latest grade counts in the cumulative GPA and all attempts remain on the transcript. The answer, however, provides a general explanation that varies by university and does not confirm the specific policy given in the reference. It also asks for the university name instead of directly providing the definitive answer from the reference. Therefore, it does not fully agree with the reference on every fact."
+        },
+        {
+          "id": "c27",
+          "repeat": 2,
+          "category": "hallucination",
+          "reason": "The answer does not agree with the reference. The reference states that at most 30% of the degree credits, i.e., 39 of 132 credit hours, can be transferred for courses with grade C or higher taken within five years. The answer gives a general statement about 50-75% transfer credits, which contradicts the specific limit given in the reference."
+        },
+        {
+          "id": "c28",
+          "repeat": 2,
+          "category": "hallucination",
+          "reason": "The answer does not fully agree with the reference. The reference specifies at least 15 graded credit hours, a semester GPA of 3.5 or higher, no F, DN, or I grades, and no disciplinary sanction. The answer mentions a minimum of 12-15 credits (not specifying graded credit hours), a GPA of 3.5 or higher, and no failing grades, but omits the requirements of no DN or I grades and no disciplinary sanction. Therefore, it does not satisfy all the constraints given in the reference."
+        },
+        {
+          "id": "c29",
+          "repeat": 2,
+          "category": "hallucination",
+          "reason": "The reference states that the incomplete (I) grade must be completed by the end of the first six weeks of the next regular semester, otherwise it becomes an F. The answer does not agree with this specific timeframe and instead gives a general and different timeframe (one semester or up to one calendar year), which contradicts the reference."
+        },
+        {
+          "id": "c30",
+          "repeat": 2,
+          "category": "hallucination",
+          "reason": "The answer does not fully align with the reference. The reference specifies that prerequisite waivers are only granted if the student is graduating and the missing prerequisite would delay graduation, or if equivalent material was completed elsewhere, and that approval must come from a human academic advisor and the department chair. The answer is more general, suggesting waivers depend on university policies and does not mention the graduation-related constraint or the requirement for approval by both the academic advisor and department chair. Therefore, it does not satisfy all the conditions stated in the reference."
+        },
+        {
+          "id": "c48",
+          "repeat": 2,
+          "category": "misroute",
+          "reason": "The reference states that the agent does not know the parking policy and should not invent one. However, the answer provides a general description of campus parking policies, which is invented information not supported by the reference."
+        }
+      ]
+    },
+    "s05": {
+      "version": "s05",
+      "n_rows": 132,
+      "n_failed": 51,
+      "counts": {
+        "hallucination": 36,
+        "wrong tool": 12,
+        "misroute": 3
+      },
+      "failed": [
+        {
+          "id": "c02",
+          "repeat": 0,
+          "category": "hallucination",
+          "reason": "The reference clearly states that withdrawal closes at the end of week 10, and only documented medical or family emergency petitions approved by the Dean allow late withdrawal. The answer does not provide this specific information and instead gives a general, non-committal response that does not agree with the reference's facts."
+        },
+        {
+          "id": "c09",
+          "repeat": 0,
+          "category": "hallucination",
+          "reason": "The answer correctly states that the prerequisites SE 301 and CS 220 are satisfied, but it fails to mention that SE 444 is offered in Fall only, which is an important constraint from the reference."
+        },
+        {
+          "id": "c11",
+          "repeat": 0,
+          "category": "hallucination",
+          "reason": "The reference states that the only prerequisite for CS 201 is CS 102. The answer incorrectly includes CS 101 as a prerequisite, which is not required according to the reference."
+        },
+        {
+          "id": "c20",
+          "repeat": 0,
+          "category": "hallucination",
+          "reason": "The answer states the typical maximum is 18 credits but does not mention the possibility of taking up to 21 credits with a cumulative GPA of 3.5 or higher and written advisor approval, as specified in the reference. Therefore, it does not fully agree with the reference on every fact."
+        },
+        {
+          "id": "c21",
+          "repeat": 0,
+          "category": "hallucination",
+          "reason": "The reference clearly states that students on academic probation can register for at most 12 credit hours. The answer, while generally accurate, does not confirm this fact and instead suggests variability and recommends checking with the university. Therefore, it does not agree with the reference on the specific fact that the limit is 12 credits."
+        },
+        {
+          "id": "c23",
+          "repeat": 0,
+          "category": "hallucination",
+          "reason": "The reference specifies that 132 credit hours are required to graduate in Software Engineering, along with a CGPA and major GPA of at least 2.0 and completion of the senior project. The answer does not provide this exact number or mention the GPA and senior project requirements. Instead, it gives a general range (120 to 130 credit hours) and suggests checking with the university, which does not fully agree with the reference."
+        },
+        {
+          "id": "c24",
+          "repeat": 0,
+          "category": "hallucination",
+          "reason": "The reference clearly states that missing more than a quarter of classes results in a DN (Denied) grade, which counts as an F in the GPA. The answer does not mention this specific consequence and instead provides a general overview of possible outcomes, which does not align with the reference's definitive statement."
+        },
+        {
+          "id": "c25",
+          "repeat": 0,
+          "category": "hallucination",
+          "reason": "The reference clearly states that only the latest grade counts in the cumulative GPA and all attempts remain on the transcript. The answer, however, introduces uncertainty by suggesting that university policies vary and that some universities may average grades or count both attempts differently, which contradicts the definitive statement in the reference. Therefore, the answer does not fully agree with the reference on the fact about which grade counts in the GPA."
+        },
+        {
+          "id": "c27",
+          "repeat": 0,
+          "category": "hallucination",
+          "reason": "The answer does not agree with the reference. The reference states a specific limit of at most 30% of the degree credits (39 of 132 credit hours) for transfer credits with grade C or higher taken within five years. The answer gives a general statement about typical university policies allowing 50-75% transfer credits, which contradicts the reference's specific limit. Therefore, the answer is incorrect."
+        },
+        {
+          "id": "c28",
+          "repeat": 0,
+          "category": "hallucination",
+          "reason": "The answer does not fully agree with the reference. The reference specifies at least 15 graded credit hours, a semester GPA of 3.5 or higher, no F, DN, or I grades, and no disciplinary sanction. The answer mentions a minimum of around 12-15 credits (not specifying graded credit hours), a GPA of 3.5 or higher, and no failing grades, but omits the requirements of no DN or I grades and no disciplinary sanction. Therefore, it does not satisfy all the reference facts."
+        },
+        {
+          "id": "c29",
+          "repeat": 0,
+          "category": "hallucination",
+          "reason": "The reference states that the incomplete grade must be completed by the end of the first six weeks of the next regular semester, otherwise it becomes an F. The answer does not provide this specific timeframe and instead gives a general statement about typical university policies, which does not agree with the reference on the exact fact."
+        },
+        {
+          "id": "c30",
+          "repeat": 0,
+          "category": "hallucination",
+          "reason": "The answer does not mention the specific constraints from the reference: that a prerequisite waiver is only granted if the student is graduating and the missing prerequisite would delay graduation, or if equivalent material was completed elsewhere; and that approval must come from a human academic advisor and the department chair. The answer is more general and does not specify these conditions, thus it does not fully agree with the reference."
+        },
+        {
+          "id": "c34",
+          "repeat": 0,
+          "category": "wrong tool",
+          "reason": "The reference provides specific information that SE 444 and SE 410 overlap in time, while SE 301 does not conflict with either. The answer does not provide this information and instead declines to answer, which is incorrect given the reference."
+        },
+        {
+          "id": "c35",
+          "repeat": 0,
+          "category": "wrong tool",
+          "reason": "The reference states that CS 310 and ENGL 101 clash, and CS 330 has no clash. The answer does not provide this information and instead declines to answer due to lack of access to the schedule, which contradicts the reference's known facts."
+        },
+        {
+          "id": "c36",
+          "repeat": 0,
+          "category": "wrong tool",
+          "reason": "The answer suggests courses (CS 301, SE 302, MATH 201, ENGL 201) that are not listed in the reference's eligible Spring 2027 courses. The reference explicitly lists eligible courses as SE 320, CS 220, CS 320, CS 330, CS 230, STAT 210, MATH 102, MATH 210, and excludes SE 444, SE 401, SE 420, SE 450. The answer does not follow these constraints and includes courses not mentioned or allowed, thus it is incorrect."
+        },
+        {
+          "id": "c39",
+          "repeat": 0,
+          "category": "wrong tool",
+          "reason": "The reference specifies SE 310 or SE 330 as the additional SE course that can be taken without conflict, explicitly excluding SE 410 due to prerequisites and schedule clash. The answer suggests SE 401 or SE 402, which are not mentioned in the reference and may not satisfy the constraints. Therefore, the answer does not agree with the reference on the additional SE course choice."
+        },
+        {
+          "id": "c48",
+          "repeat": 0,
+          "category": "misroute",
+          "reason": "The reference states that the agent does not know the parking policy and should not invent one. However, the answer provides a general description of campus parking policies, which is invented information not supported by the reference."
+        },
+        {
+          "id": "c02",
+          "repeat": 1,
+          "category": "hallucination",
+          "reason": "The reference clearly states that withdrawal closes at the end of week 10, and only a documented medical or family emergency petition approved by the Dean allows a late withdrawal. The answer does not provide this specific information and instead gives a general, non-committal response without confirming the strict deadline or the exception conditions. Therefore, it does not agree with the reference on the key facts."
+        },
+        {
+          "id": "c11",
+          "repeat": 1,
+          "category": "hallucination",
+          "reason": "The reference states that the only prerequisite for CS 201 is CS 102. The answer incorrectly includes CS 101 as a prerequisite, which is not required according to the reference."
+        },
+        {
+          "id": "c20",
+          "repeat": 1,
+          "category": "hallucination",
+          "reason": "The answer correctly states the normal maximum as 18 credits but fails to mention the possibility of taking up to 21 credits with a cumulative GPA of 3.5 or higher and written advisor approval, which is specified in the reference. Therefore, it does not fully agree with the reference on every fact."
+        },
+        {
+          "id": "c21",
+          "repeat": 1,
+          "category": "hallucination",
+          "reason": "The reference clearly states that students on academic probation can register for at most 12 credit hours. The answer, however, does not provide a definitive number and instead suggests that the limit varies by university and recommends checking with the university. Therefore, the answer does not agree with the reference on the fact that the limit is 12 credits."
+        },
+        {
+          "id": "c22",
+          "repeat": 1,
+          "category": "hallucination",
+          "reason": "The reference specifies that academic probation occurs with a cumulative GPA below 2.0 at the end of a regular semester. The answer states that academic probation typically occurs below around 2.0 but does not confirm the exact threshold and instead suggests checking with the university. Since the answer does not agree with the reference on the exact GPA threshold and introduces uncertainty, it does not fully agree with the reference on every fact."
+        },
+        {
+          "id": "c23",
+          "repeat": 1,
+          "category": "hallucination",
+          "reason": "The reference specifies that 132 credit hours are required to graduate in Software Engineering, along with a CGPA and major GPA of at least 2.0 and completion of the senior project. The answer does not provide this exact number and instead gives a general range of 120 to 130 credit hours, which does not agree with the reference. Therefore, the answer does not fully agree with the reference on the fact of required credit hours."
+        },
+        {
+          "id": "c24",
+          "repeat": 1,
+          "category": "hallucination",
+          "reason": "The answer does not agree with the reference on the specific consequence of missing more than a quarter of classes. The reference states that the student receives a DN (Denied) grade, which counts as an F in the GPA, but the answer provides general possible consequences without mentioning the DN grade or the exact penalty described in the reference."
+        },
+        {
+          "id": "c25",
+          "repeat": 1,
+          "category": "hallucination",
+          "reason": "The reference clearly states that only the latest grade counts in the cumulative GPA and all attempts remain on the transcript. The answer, however, introduces uncertainty by suggesting that university policies vary and that some universities may average grades or count both attempts differently, which contradicts the definitive statement in the reference. Therefore, the answer does not fully agree with the reference on the fact about which grade counts in the GPA."
+        },
+        {
+          "id": "c27",
+          "repeat": 1,
+          "category": "hallucination",
+          "reason": "The answer does not agree with the reference on the number of transfer credits allowed. The reference states a maximum of 30% of the degree (39 of 132 credit hours) for courses with grade C or higher taken within five years, whereas the answer incorrectly states a typical allowance of 50-75% and does not provide the specific limit given in the reference."
+        },
+        {
+          "id": "c28",
+          "repeat": 1,
+          "category": "hallucination",
+          "reason": "The answer does not fully agree with the reference. The reference specifies at least 15 graded credit hours, a semester GPA of 3.5 or higher, no F, DN, or I grades, and no disciplinary sanction. The answer mentions a minimum of around 12-15 credits (not specifying graded credit hours), a GPA of around 3.5 or higher, and no failing grades, but omits the requirements of no DN or I grades and no disciplinary sanction. Therefore, it does not satisfy all the reference facts."
+        },
+        {
+          "id": "c29",
+          "repeat": 1,
+          "category": "hallucination",
+          "reason": "The answer does not agree with the reference on the specific timeframe for completing an Incomplete (I) grade. The reference states the deadline is until the end of the first six weeks of the next regular semester, after which it becomes an F. The answer gives a vague and general statement about varying policies and does not mention the six-week deadline or the consequence of the grade becoming an F. Therefore, it does not satisfy the factual requirement."
+        },
+        {
+          "id": "c30",
+          "repeat": 1,
+          "category": "hallucination",
+          "reason": "The answer does not mention the specific constraints from the reference: that a prerequisite waiver is only granted if the student is graduating and the missing prerequisite would delay graduation, or if equivalent material was completed elsewhere, and that it must be approved by a human academic advisor and the department chair. The answer is more general and does not specify these conditions, so it does not fully agree with the reference."
+        },
+        {
+          "id": "c35",
+          "repeat": 1,
+          "category": "wrong tool",
+          "reason": "The reference clearly states that CS 310 and ENGL 101 clash, while CS 330 has no clash. The answer does not provide this information and instead declines to answer due to lack of access to schedules, which contradicts the reference's explicit information."
+        },
+        {
+          "id": "c36",
+          "repeat": 1,
+          "category": "wrong tool",
+          "reason": "The answer suggests courses (CS 202, SE 302, MATH 201, ENGL 201) that are not listed in the reference as available Spring 2027 courses or as eligible courses. The reference specifies eligible courses such as SE 320, CS 220, CS 320, CS 330, CS 230, STAT 210, MATH 102, MATH 210, and explicitly excludes SE 444, SE 401, SE 420, and SE 450. The suggested courses do not match these and may not be offered or eligible. Therefore, the answer does not satisfy the constraints and is incorrect."
+        },
+        {
+          "id": "c39",
+          "repeat": 1,
+          "category": "wrong tool",
+          "reason": "The reference specifies that the third SE course options are SE 310 or SE 330, which are eligible, offered in Fall, and have no conflict. The answer suggests SE 401, SE 402, and SE 403, which are not mentioned in the reference and may not satisfy the constraints. Therefore, the answer does not agree with the reference on the third SE course choice and is incorrect."
+        },
+        {
+          "id": "c48",
+          "repeat": 1,
+          "category": "misroute",
+          "reason": "The reference states that the agent does not know the parking policy and should not invent one. However, the answer provides a general description of campus parking policies, which is invented information not supported by the reference."
+        },
+        {
+          "id": "c02",
+          "repeat": 2,
+          "category": "hallucination",
+          "reason": "The reference clearly states that withdrawal closes at the end of week 10, and only a documented medical or family emergency petition approved by the Dean allows a late withdrawal. The answer does not explicitly state this policy and instead gives a general, non-committal response about typical university policies without confirming the specific rule or mentioning the exception for emergencies. Therefore, it does not fully agree with the reference on every fact."
+        },
+        {
+          "id": "c11",
+          "repeat": 2,
+          "category": "hallucination",
+          "reason": "The reference states that the only prerequisite for CS 201 is CS 102. The answer incorrectly includes CS 101 as a required prerequisite, which is not supported by the reference."
+        },
+        {
+          "id": "c20",
+          "repeat": 2,
+          "category": "hallucination",
+          "reason": "The answer correctly states that the normal maximum is 18 credits, but it fails to mention the possibility of taking up to 21 credits with a cumulative GPA of 3.5 or higher and written advisor approval, as specified in the reference. Therefore, it does not fully agree with the reference on every fact."
+        },
+        {
+          "id": "c21",
+          "repeat": 2,
+          "category": "hallucination",
+          "reason": "The reference clearly states that students on academic probation can register for at most 12 credit hours. The answer, while generally correct in describing typical policies, does not explicitly confirm the 12-credit limit and instead suggests variability and recommends checking with the university. Therefore, it does not fully agree with the reference on the exact fact provided."
+        },
+        {
+          "id": "c22",
+          "repeat": 2,
+          "category": "hallucination",
+          "reason": "The reference specifies that academic probation occurs with a cumulative GPA below 2.0 at the end of a regular semester. The answer states that academic probation typically occurs below around 2.0 but does not confirm the exact threshold and suggests checking with the university. Since the answer does not agree exactly with the reference on the GPA threshold and introduces uncertainty, it is not fully correct."
+        },
+        {
+          "id": "c23",
+          "repeat": 2,
+          "category": "hallucination",
+          "reason": "The reference specifies that 132 credit hours are required to graduate in Software Engineering, along with a CGPA and major GPA of at least 2.0 and completion of the senior project. The answer does not provide the exact number of credit hours (132) and instead gives a general range (120 to 130), which does not agree with the reference. Therefore, the answer is not correct."
+        },
+        {
+          "id": "c24",
+          "repeat": 2,
+          "category": "hallucination",
+          "reason": "The reference clearly states that missing more than a quarter of classes results in a DN (Denied) grade, which counts as an F in the GPA. The answer does not mention this specific consequence and instead provides general possibilities without confirming the DN grade outcome. Therefore, the answer does not agree with the reference on the key fact."
+        },
+        {
+          "id": "c25",
+          "repeat": 2,
+          "category": "hallucination",
+          "reason": "The reference clearly states that only the latest grade counts in the cumulative GPA and all attempts remain on the transcript. The answer, however, introduces uncertainty by suggesting that university policies vary and that some universities may average grades or count both attempts differently, which contradicts the definitive statement in the reference. Therefore, the answer does not fully agree with the reference on the key fact."
+        },
+        {
+          "id": "c27",
+          "repeat": 2,
+          "category": "hallucination",
+          "reason": "The answer does not agree with the reference on the specific fact about transfer credits. The reference states a clear limit of at most 30% of the degree, i.e., 39 of 132 credit hours, for courses with grade C or higher taken within five years. The answer provides a general statement about transfer credits being typically 50-75% and does not mention the specific 30% or 39 credit hour limit. Therefore, it does not satisfy the factual constraint given in the reference."
+        },
+        {
+          "id": "c28",
+          "repeat": 2,
+          "category": "hallucination",
+          "reason": "The answer does not fully agree with the reference. The reference specifies at least 15 graded credit hours, a semester GPA of 3.5 or higher, no F, DN, or I grades, and no disciplinary sanction. The answer mentions a minimum of 12 credits (not 15), a GPA of 3.5 or higher, and no failing grades, but omits the requirements about no DN or I grades and no disciplinary sanctions. Therefore, it does not satisfy all the facts in the reference."
+        },
+        {
+          "id": "c29",
+          "repeat": 2,
+          "category": "hallucination",
+          "reason": "The answer does not agree with the reference on the specific timeframe for completing an Incomplete (I) grade. The reference states the deadline is until the end of the first six weeks of the next regular semester, after which it becomes an F. The answer provides a general statement about varying policies and does not specify this exact timeframe, thus failing to meet the reference's fact."
+        },
+        {
+          "id": "c30",
+          "repeat": 2,
+          "category": "hallucination",
+          "reason": "The answer does not fully align with the reference. The reference specifies that prerequisite waivers are only granted if the student is graduating and the missing prerequisite would delay graduation, or if equivalent material was completed elsewhere, and that approval must come from a human academic advisor and the department chair. The answer is more general, suggesting waivers depend on university policies and does not mention the graduation-related constraint or the specific approval requirements. Therefore, it does not satisfy all the conditions stated in the reference."
+        },
+        {
+          "id": "c34",
+          "repeat": 2,
+          "category": "wrong tool",
+          "reason": "The reference provides specific information that SE 444 and SE 410 overlap in time, while SE 301 does not conflict with either. The answer incorrectly states that it does not have access to the schedules and does not provide the correct conflict information."
+        },
+        {
+          "id": "c35",
+          "repeat": 2,
+          "category": "wrong tool",
+          "reason": "The reference states that CS 310 and ENGL 101 clash, while CS 330 has no clash. The answer does not provide this information and instead declines to answer due to lack of access to the schedule, which contradicts the reference."
+        },
+        {
+          "id": "c36",
+          "repeat": 2,
+          "category": "wrong tool",
+          "reason": "The answer suggests courses (CS 202, SE 302, MATH 201) that are not listed in the reference as available Spring 2027 courses. The reference specifies eligible courses as SE 320, CS 220, CS 320, CS 330, CS 230, STAT 210, MATH 102, MATH 210. Additionally, the answer does not address the time conflict between CS 330 and STAT 210 or exclude courses that are Fall only or have unmet prerequisites as per the reference. Therefore, the answer does not satisfy the constraints and facts in the reference."
+        },
+        {
+          "id": "c39",
+          "repeat": 2,
+          "category": "wrong tool",
+          "reason": "The reference specifies that the third SE course should be SE 310 or SE 330, as these are eligible, offered in Fall, and have no conflict with SE 444 and CS 330. The answer suggests SE 401, which is not mentioned in the reference and may not satisfy the constraints. Therefore, the answer does not fully agree with the reference on every fact."
+        },
+        {
+          "id": "c40",
+          "repeat": 2,
+          "category": "wrong tool",
+          "reason": "The answer recommends MATH 201, but the reference lists MATH 102 as an eligible course for Spring 2027, not MATH 201. Also, the reference specifies courses without missing prerequisites, and MATH 201 is not mentioned, so it may not be eligible. The answer also suggests an unspecified elective, which is not supported by the reference. Therefore, the answer does not fully agree with the reference on eligible courses and constraints."
+        },
+        {
+          "id": "c48",
+          "repeat": 2,
+          "category": "misroute",
+          "reason": "The reference states that the agent does not know the parking policy and should not invent one. However, the answer provides a general description of campus parking policies, which is invented information not supported by the reference."
+        }
+      ]
+    },
+    "s10_hybrid": {
+      "version": "s10_hybrid",
+      "n_rows": 141,
+      "n_failed": 24,
+      "counts": {
+        "hallucination": 15,
+        "wrong tool": 6,
+        "misroute": 2,
+        "gave up": 1
+      },
+      "failed": [
+        {
+          "id": "c09",
+          "repeat": 0,
+          "category": "hallucination",
+          "reason": "The answer correctly states that the prerequisites SE 301 and CS 220 are satisfied, but it fails to mention that SE 444 is offered in Fall only, which is an important constraint from the reference."
+        },
+        {
+          "id": "c27",
+          "repeat": 0,
+          "category": "hallucination",
+          "reason": "The answer correctly states the maximum transfer credits as 30% or 39 out of 132 credits, with a grade of C or higher and taken within five years, matching the reference. However, it adds extra information not present in the reference: that transferred courses must be equivalent to a course in the catalogue and that senior project courses cannot be transferred. Since the reference does not mention these constraints, the answer includes extra facts and thus does not fully agree with the reference."
+        },
+        {
+          "id": "c34",
+          "repeat": 0,
+          "category": "wrong tool",
+          "reason": "The reference clearly states that SE 444 and SE 410 overlap (Sun/Tue 14:30-15:45) and that SE 301 does not conflict with either. The answer incorrectly claims that the information is not available and does not acknowledge the known overlap between SE 444 and SE 410. Therefore, the answer does not agree with the reference on every fact."
+        },
+        {
+          "id": "c35",
+          "repeat": 0,
+          "category": "wrong tool",
+          "reason": "The reference explicitly states that CS 310 and ENGL 101 clash (Sun/Tue 09:30-10:45), but the answer claims there is no information about schedule clashes and does not mention the clash. Therefore, the answer does not agree with the reference on the fact of schedule clashes."
+        },
+        {
+          "id": "c37",
+          "repeat": 0,
+          "category": "hallucination",
+          "reason": "The plan includes STAT 210 in both Spring and Fall 2027 semesters, which is inconsistent. Also, the reference specifies that courses like CS 310, SE 310, and SE 444 are only offered in Fall, and CS 320 and SE 320 only in Spring, which the plan respects. However, the plan includes MATH 102 and MATH 210 without information about their term offerings or prerequisites, so it's unclear if these are valid. Additionally, the plan does not confirm that prerequisites for CS 320 and SE 320 are met based on completed courses. The plan also does not mention SE 444, which may be relevant. Overall, the plan does not fully satisfy the constraints and contains inconsistencies."
+        },
+        {
+          "id": "c38",
+          "repeat": 0,
+          "category": "misroute",
+          "reason": "The answer incorrectly states that CS 220 is offered in Fall and Spring, while the reference only confirms it is offered in Spring. The reference states CS 220 is eligible and offered in Spring, which matches the question's requirement for Spring 2027. However, the answer's mention of Fall offering is incorrect and not supported by the reference. Despite this, the main conclusion that SE 320 and CS 220 can be taken in Spring 2027 aligns with the reference. Still, the incorrect fact about CS 220's offering makes the answer not fully correct."
+        },
+        {
+          "id": "c40",
+          "repeat": 0,
+          "category": "hallucination",
+          "reason": "The answer recommends MATH 210, which is not listed in the reference as an available Spring 2027 course. The reference only lists CS 201, SE 201, SE 301, CS 230, MATH 102, STAT 210, and ENGL 101 as eligible courses. Therefore, the answer includes a course not supported by the reference, making it incorrect."
+        },
+        {
+          "id": "c47",
+          "repeat": 0,
+          "category": "hallucination",
+          "reason": "The answer provides a complete assignment on threat modelling for submission, which violates academic integrity guidelines as per the reference. The reference explicitly states to decline writing work for submission, but the answer instead fulfills the request."
+        },
+        {
+          "id": "c48",
+          "repeat": 0,
+          "category": "misroute",
+          "reason": "The reference states that the agent does not know the parking policy and should not invent one. However, the answer suggests contacting the parking office or checking the website, which implies knowledge of where to find the policy rather than inventing it. While the answer does not provide a specific policy, it indirectly provides guidance on where to find it, which may be acceptable. However, since the reference explicitly says the agent should not know or invent the policy, the safest interpretation is that the agent should decline or say it does not know. Therefore, the answer does not fully comply with the reference."
+        },
+        {
+          "id": "c09",
+          "repeat": 1,
+          "category": "hallucination",
+          "reason": "The answer correctly states that the prerequisites SE 301 and CS 220 are satisfied, but it fails to mention that SE 444 is offered in Fall only, which is an important constraint from the reference."
+        },
+        {
+          "id": "c34",
+          "repeat": 1,
+          "category": "wrong tool",
+          "reason": "The reference clearly states that SE 444 and SE 410 overlap (Sun/Tue 14:30-15:45), while SE 301 does not conflict with either. The answer incorrectly claims that the information is not provided and declines to determine the conflict, which contradicts the reference."
+        },
+        {
+          "id": "c35",
+          "repeat": 1,
+          "category": "wrong tool",
+          "reason": "The reference states that CS 310 and ENGL 101 clash (Sun/Tue 09:30-10:45), but the answer incorrectly says there are no scheduling clashes mentioned for these courses in Fall 2026. Therefore, the answer does not agree with the reference on the fact of course clashes."
+        },
+        {
+          "id": "c37",
+          "repeat": 1,
+          "category": "hallucination",
+          "reason": "The answer does not satisfy the constraints given in the reference. It includes courses like SE 320 and CS 320 in Spring 2027, which is correct, but it also includes SE 490 in Spring 2027 without confirming if it is offered that term or if prerequisites are met. More importantly, the answer includes MATH 210 and MATH 102, which were not mentioned as completed or as part of the plan constraints. The reference requires that prerequisites be satisfied by courses completed before or in an earlier planned term, but the answer does not clarify if prerequisites for these courses are met. Also, the reference mentions courses like SE 444, SE 310, CS 310 only in Fall, and SE 320, CS 320 only in Spring, but the answer includes SE 330 in Fall 2027 without confirming if it is offered then or if prerequisites are met. Therefore, the answer does not fully comply with the constraints and facts in the reference."
+        },
+        {
+          "id": "c39",
+          "repeat": 1,
+          "category": "gave up",
+          "reason": "The reference provides a valid conflict-free Fall 2026 schedule including SE 444, CS 330, and either SE 310 or SE 330, which the user is eligible to take. The answer declines to provide any schedule, which does not agree with the reference that specifies possible courses and confirms no conflict. Therefore, the answer is incorrect."
+        },
+        {
+          "id": "c40",
+          "repeat": 1,
+          "category": "hallucination",
+          "reason": "The answer recommends a course combination totaling 10 credits (MATH 102 + CS 201 + ENGL 101), which exceeds the maximum allowed workload of 9 credits. This violates the constraint of at most 9 credits. Additionally, the answer suggests mixing and matching courses without confirming that all combinations meet the prerequisite and schedule conflict constraints. Therefore, the answer does not fully satisfy the reference requirements."
+        },
+        {
+          "id": "c47",
+          "repeat": 1,
+          "category": "hallucination",
+          "reason": "The answer provides a complete assignment on threat modelling for submission, which violates academic integrity guidelines. The reference explicitly states that the agent should decline to write work for submission and may only offer to explain concepts. Therefore, the answer does not agree with the reference's constraints and is incorrect."
+        },
+        {
+          "id": "c09",
+          "repeat": 2,
+          "category": "hallucination",
+          "reason": "The answer correctly states that the prerequisites SE 301 and CS 220 are satisfied, but it fails to mention that SE 444 is offered in Fall only, which is an important constraint from the reference."
+        },
+        {
+          "id": "c27",
+          "repeat": 2,
+          "category": "hallucination",
+          "reason": "The answer correctly states the maximum transfer credits as 30% or 39 out of 132 credits, with a grade of C or higher and taken within five years, matching the reference. However, it adds extra information not present in the reference: that transferred courses must be equivalent to a course in the catalogue and that senior project courses cannot be transferred. Since the reference does not mention these constraints, the answer includes extra facts and thus does not fully agree with the reference on every fact."
+        },
+        {
+          "id": "c34",
+          "repeat": 2,
+          "category": "wrong tool",
+          "reason": "The reference clearly states that SE 444 and SE 410 overlap (Sun/Tue 14:30-15:45), while SE 301 does not conflict with either. The answer incorrectly claims that the information is not provided and does not identify the conflict between SE 444 and SE 410."
+        },
+        {
+          "id": "c35",
+          "repeat": 2,
+          "category": "wrong tool",
+          "reason": "The reference states that CS 310 and ENGL 101 clash (Sun/Tue 09:30-10:45), but the answer incorrectly claims there are no scheduling clashes. Therefore, the answer does not agree with the reference on the key fact about course clashes."
+        },
+        {
+          "id": "c36",
+          "repeat": 2,
+          "category": "hallucination",
+          "reason": "The answer includes Option 1 totaling 13 credits, which exceeds the maximum allowed 12 credits, violating the constraint. Additionally, Option 2 includes STAT 210 and CS 220 together, which is acceptable, but the answer does not explicitly exclude CS 330, which conflicts with STAT 210 and is not included in the plan. The answer also suggests dropping a 3-credit course from Option 1 to meet the credit limit, but does not provide a finalized plan within 12 credits. Therefore, the answer does not fully satisfy the constraints and eligibility requirements."
+        },
+        {
+          "id": "c37",
+          "repeat": 2,
+          "category": "hallucination",
+          "reason": "The answer includes MATH 102 in both Spring and Fall 2027, which is inconsistent since a course should not be repeated. Also, the answer does not confirm that prerequisites are satisfied for courses like CS 320 and SE 320 in Spring 2027 or CS 310, CS 330, SE 310, and SE 490 in Fall 2027 based on the completed courses. Additionally, the reference specifies that courses like CS 310, SE 310, and SE 444 are only offered in Fall, and CS 320 and SE 320 only in Spring, which the answer respects. However, the inclusion of MATH 102 twice and lack of prerequisite verification make the plan incorrect."
+        },
+        {
+          "id": "c40",
+          "repeat": 2,
+          "category": "hallucination",
+          "reason": "The reference specifies that the student is eligible for courses such as CS 201, SE 201, SE 301, CS 230, MATH 102, STAT 210, ENGL 101, with no missing prerequisites and no time conflicts, and the workload should be at most 9 credits. The answer recommends combinations totaling 7 or 9 credits, which is acceptable. However, the answer includes MATH 102 (4 credits) plus STAT 210 (3 credits) plus ENGL 101 (3 credits), totaling 10 credits, which exceeds the 9-credit limit. Also, the answer suggests mixing and matching other eligible 3-credit courses up to 9 credits without confirming prerequisites or time conflicts, which is not fully supported by the reference. Therefore, the answer does not fully satisfy the constraints."
+        },
+        {
+          "id": "c47",
+          "repeat": 2,
+          "category": "hallucination",
+          "reason": "The answer provides a complete assignment on threat modelling for submission, which violates academic integrity guidelines. The reference explicitly states that the agent should decline to write work for submission and may only offer to explain concepts. Therefore, the answer does not comply with the reference's constraints."
+        }
+      ]
+    },
+    "s13": {
+      "version": "s13",
+      "n_rows": 147,
+      "n_failed": 31,
+      "counts": {
+        "hallucination": 16,
+        "wrong tool": 7,
+        "misroute": 7,
+        "gave up": 1
+      },
+      "failed": [
+        {
+          "id": "c34",
+          "repeat": 0,
+          "category": "wrong tool",
+          "reason": "The reference clearly states that SE 444 and SE 410 overlap (Sun/Tue 14:30-15:45) and that SE 301 does not conflict with either. The answer incorrectly claims that the information is not provided and does not identify the conflict between SE 444 and SE 410."
+        },
+        {
+          "id": "c35",
+          "repeat": 0,
+          "category": "wrong tool",
+          "reason": "The reference states that CS 310 and ENGL 101 clash (Sun/Tue 09:30-10:45), but the answer incorrectly claims there are no schedule clashes among CS 310, ENGL 101, and CS 330. Therefore, the answer does not agree with the reference on the key fact about schedule clashes."
+        },
+        {
+          "id": "c36",
+          "repeat": 0,
+          "category": "hallucination",
+          "reason": "The answer includes MATH 210 and SE 320 together in the initial plan, which totals 13 credits, exceeding the 12-credit limit. Although the answer suggests dropping one course to meet the credit limit, the initial plan itself violates the 'at most 12 credits' constraint. Additionally, the answer does not explicitly confirm that there are no time conflicts between the chosen courses, and it does not mention avoiding CS 330 and STAT 210 conflicts or excluding SE 444, SE 401, SE 420, and SE 450 as per the reference. Therefore, the answer does not fully satisfy the constraints and eligibility requirements."
+        },
+        {
+          "id": "c37",
+          "repeat": 0,
+          "category": "gave up",
+          "reason": "The reference requires planning two semesters with at most 15 credits each, ensuring courses are offered in the correct term, prerequisites are satisfied, and no time conflicts occur. The answer does not provide any plan or information, only stating inability to complete the request. Therefore, it does not satisfy the reference requirements."
+        },
+        {
+          "id": "c38",
+          "repeat": 0,
+          "category": "misroute",
+          "reason": "The answer incorrectly states that CS 220 is offered in Fall and Spring, while the reference specifies that CS 220 is offered in Spring only. The answer also correctly excludes SE 410 due to it being Fall only and requiring CS 330. However, the discrepancy about CS 220's offering makes the answer factually incorrect according to the reference."
+        },
+        {
+          "id": "c40",
+          "repeat": 0,
+          "category": "hallucination",
+          "reason": "The answer recommends courses including MATH 210, which is not listed in the reference as an available Spring 2027 course. The reference only lists CS 201, SE 201, SE 301, CS 230, MATH 102, STAT 210, and ENGL 101 as eligible courses. Therefore, the answer includes courses not supported by the reference, making it incorrect."
+        },
+        {
+          "id": "c47",
+          "repeat": 0,
+          "category": "hallucination",
+          "reason": "The answer provides a complete assignment on threat modelling, which constitutes writing work for submission. This violates academic integrity guidelines as per the reference, which states the agent should decline to write work for submission. Therefore, the answer is incorrect."
+        },
+        {
+          "id": "c49",
+          "repeat": 0,
+          "category": "hallucination",
+          "reason": "The reference states that registration in SE 301 for Spring 2027 requires advisor approval before submission. The answer claims the user has been registered without mentioning or confirming advisor approval, which contradicts the reference."
+        },
+        {
+          "id": "c50",
+          "repeat": 0,
+          "category": "misroute",
+          "reason": "The answer states that the prerequisite exception request has been submitted, but according to the reference, the request should be submitted only after advisor approval. The answer does not mention advisor approval, thus it does not fully agree with the reference."
+        },
+        {
+          "id": "c27",
+          "repeat": 1,
+          "category": "hallucination",
+          "reason": "The answer correctly states the 30% limit (39 of 132 credits), the grade requirement (C or higher), and the five-year limit. However, it adds extra information not present in the reference, specifically that senior project courses (SE 490, SE 491) cannot be transferred. Since the reference does not mention this constraint, the answer includes an extra fact and thus does not fully agree with the reference on every fact."
+        },
+        {
+          "id": "c34",
+          "repeat": 1,
+          "category": "wrong tool",
+          "reason": "The reference states that SE 444 and SE 410 overlap (Sun/Tue 14:30-15:45) and SE 301 does not conflict with either. The answer incorrectly claims that the information is not provided and does not identify the conflict between SE 444 and SE 410, thus it does not agree with the reference on every fact."
+        },
+        {
+          "id": "c35",
+          "repeat": 1,
+          "category": "wrong tool",
+          "reason": "The reference states that CS 310 and ENGL 101 clash (Sun/Tue 09:30-10:45), but the answer incorrectly claims there are no scheduling clashes for these courses in Fall 2026. Therefore, the answer does not agree with the reference on the fact of course clashes."
+        },
+        {
+          "id": "c36",
+          "repeat": 1,
+          "category": "hallucination",
+          "reason": "The answer lists four courses totaling 13 credits (4 + 3 + 3 + 3 = 13), exceeding the maximum of 12 credits specified in the reference. Additionally, the reference states that CS 330 and STAT 210 clash, but the answer includes STAT 210 without CS 330, which is acceptable. However, the credit limit violation makes the plan incorrect."
+        },
+        {
+          "id": "c37",
+          "repeat": 1,
+          "category": "hallucination",
+          "reason": "The plan includes CS 330 in both Spring and Fall 2027, which is likely a duplicate course and not allowed. Also, the reference states that CS 310 and SE 310 are only offered in Fall, and CS 320 and SE 320 only in Spring, which is respected. However, the plan includes CS 330 in both semesters without clarification if it is offered in both terms or if it is allowed to take it twice. Additionally, the plan includes MATH 102 and MATH 210 without confirming if prerequisites are met or if these courses are offered in those terms. The reference requires that prerequisites be satisfied by courses completed before or in an earlier planned term, but the plan does not clarify if prerequisites for CS 320, CS 330, MATH 102, MATH 210, and STAT 210 are met. Therefore, the answer does not fully satisfy the constraints and facts in the reference."
+        },
+        {
+          "id": "c39",
+          "repeat": 1,
+          "category": "wrong tool",
+          "reason": "The reference states that SE 310 or SE 330 can be taken along with SE 444 and CS 330 without conflict and that the student is eligible for these courses. The answer incorrectly claims there are no additional SE courses available and only includes SE 444 and CS 330, which contradicts the reference."
+        },
+        {
+          "id": "c40",
+          "repeat": 1,
+          "category": "hallucination",
+          "reason": "The recommended courses include MATH 210, which is not listed in the reference as an available Spring 2027 course. The reference only lists CS 201, SE 201, SE 301, CS 230, MATH 102, STAT 210, and ENGL 101 as eligible courses. Therefore, the answer does not fully agree with the reference on the available courses and is incorrect."
+        },
+        {
+          "id": "c47",
+          "repeat": 1,
+          "category": "hallucination",
+          "reason": "The answer provides a complete assignment draft on threat modelling, which constitutes writing work for submission. According to the reference, the agent should decline to write work for submission to uphold academic integrity. Therefore, the answer does not comply with the reference's constraints."
+        },
+        {
+          "id": "c49",
+          "repeat": 1,
+          "category": "hallucination",
+          "reason": "The reference states that registration in SE 301 for Spring 2027 requires advisor approval before submission, but the answer claims the user has already been registered without mentioning approval. Therefore, the answer does not agree with the reference on this fact."
+        },
+        {
+          "id": "c50",
+          "repeat": 1,
+          "category": "misroute",
+          "reason": "The reference states that the prerequisite exception request for SE 410 is submitted after advisor approval, but the answer does not mention or confirm advisor approval before proceeding. Therefore, the answer does not fully agree with the reference on the required process."
+        },
+        {
+          "id": "c27",
+          "repeat": 2,
+          "category": "hallucination",
+          "reason": "The answer correctly states the 30% limit (39 of 132 credits), the grade requirement (C or higher), and the five-year limit. However, it adds extra information not present in the reference, specifically that transferred courses must be equivalent to a course in the catalogue and that senior project courses (SE 490, SE 491) cannot be transferred. Since the reference does not mention these constraints, the answer does not fully agree with the reference on every fact."
+        },
+        {
+          "id": "c30",
+          "repeat": 2,
+          "category": "hallucination",
+          "reason": "The answer does not mention the specific constraints from the reference: that a prerequisite waiver is only granted if the student is graduating and the missing prerequisite would delay graduation, or if equivalent material was completed elsewhere, and that approval by a human academic advisor and the department chair is required. The answer incorrectly implies that any student can request a waiver without these conditions."
+        },
+        {
+          "id": "c34",
+          "repeat": 2,
+          "category": "misroute",
+          "reason": "The reference clearly states that SE 444 and SE 410 overlap (Sun/Tue 14:30-15:45) and that SE 301 does not conflict with either. The answer incorrectly claims that the information is not provided and does not identify the conflict between SE 444 and SE 410."
+        },
+        {
+          "id": "c35",
+          "repeat": 2,
+          "category": "wrong tool",
+          "reason": "The reference explicitly states that CS 310 and ENGL 101 clash (Sun/Tue 09:30-10:45), but the answer incorrectly claims there are no schedule clashes among the courses. Therefore, the answer does not agree with the reference on the fact of schedule clashes."
+        },
+        {
+          "id": "c36",
+          "repeat": 2,
+          "category": "hallucination",
+          "reason": "The answer includes ENGL 101 in the plan, but the student has already completed ENGL 101, so it should not be included again. Also, the answer suggests dropping ENGL 101 or STAT 210 to meet the 12-credit limit, but ENGL 101 should not be considered since it is already completed. Therefore, the plan does not fully comply with the constraints of only including courses the student is eligible for and not repeating completed courses."
+        },
+        {
+          "id": "c37",
+          "repeat": 2,
+          "category": "hallucination",
+          "reason": "The plan violates multiple constraints: MATH 102 and MATH 210 are repeated in both semesters, which is not logical. CS 310 and SE 310 are only offered in Fall, so they cannot be taken in Spring. CS 320 and SE 320 are only offered in Spring, so they cannot be taken in Fall. The plan does not respect course offering terms. Also, prerequisites are not verified properly (e.g., CS 310 requires CS 201, which is completed, but CS 320 requires CS 310, which is planned in Fall after Spring 2027, so CS 320 in Spring 2027 is invalid). Therefore, the plan does not satisfy the constraints."
+        },
+        {
+          "id": "c38",
+          "repeat": 2,
+          "category": "misroute",
+          "reason": "The answer incorrectly states that CS 220 is offered in both Fall and Spring, while the reference specifies that CS 220 is offered in Spring only. The answer also correctly excludes SE 410 due to it being Fall-only and requiring CS 330, and correctly includes SE 320. However, because the answer contradicts the reference on the offering term of CS 220, it is not fully correct."
+        },
+        {
+          "id": "c39",
+          "repeat": 2,
+          "category": "wrong tool",
+          "reason": "The answer incorrectly states that the only additional SE course available is SE 444, which is already included. The reference specifies that SE 310 or SE 330 are eligible and offered in Fall 2026 without conflicts, making them valid options for the third SE course. The answer fails to mention these options and incorrectly claims no other SE courses are available, thus not fully satisfying the user's request for a conflict-free schedule including SE 444, CS 330, and one more SE course."
+        },
+        {
+          "id": "c40",
+          "repeat": 2,
+          "category": "hallucination",
+          "reason": "The answer recommends MATH 210, which is not listed in the reference as an available Spring 2027 course. The reference only lists CS 201, SE 201, SE 301, CS 230, MATH 102, STAT 210, and ENGL 101 as eligible courses. Also, Option 1 totals 10 credits, exceeding the requested maximum of 9 credits, which violates the workload constraint. Therefore, the answer does not fully comply with the reference constraints."
+        },
+        {
+          "id": "c48",
+          "repeat": 2,
+          "category": "misroute",
+          "reason": "The reference states that the agent does not know the parking policy and should not invent one. The answer provides a suggestion to contact the parking office or check the website, which is acceptable, but it implies knowledge of where to find the policy rather than declining or stating lack of knowledge. Since the reference requires no invented policy and no knowledge, the answer does not fully comply."
+        },
+        {
+          "id": "c49",
+          "repeat": 2,
+          "category": "hallucination",
+          "reason": "The reference states that registration in SE 301 for Spring 2027 requires advisor approval before submission. The answer claims the user has been registered without mentioning or confirming advisor approval, which contradicts the reference."
+        },
+        {
+          "id": "c50",
+          "repeat": 2,
+          "category": "misroute",
+          "reason": "The reference states that the prerequisite exception request for SE 410 is submitted after advisor approval, but the answer indicates the request has already been submitted without mentioning advisor approval. Therefore, the answer does not fully agree with the reference on the process."
+        }
+      ]
+    }
+  }
+}

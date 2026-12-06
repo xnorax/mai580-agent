@@ -1,0 +1,48 @@
+id,question,reference,answer,judge_correct,my_correct,grader,note
+c07,Tell me about SE 491.,"Senior Project II: 3 credits, prerequisite SE 490, offered in Fall and Spring.","SE 491 is titled ""Senior Project II."" It is a 3-credit course focused on the capstone project involving implementation, testing, and delivery. The prerequisite is SE 490. It is offered in both Fall and Spring semesters.",1,1,"Claude Code, at the student's request",
+c33,Which SE courses are offered in Spring 2027?,"SE 201, SE 301, SE 320, SE 401, SE 420, SE 450, SE 490 and SE 491.","The SE courses offered in Spring 2027 are:
+- SE 201
+- SE 301
+- SE 320
+- SE 401
+- SE 420
+- SE 450
+- SE 490
+- SE 491",1,1,"Claude Code, at the student's request",
+c02,Can I withdraw after week 10?,No; withdrawal closes at the end of week 10. Only a documented medical or family emergency petition approved by the Dean allows a late withdrawal.,"You cannot withdraw after the end of week 10 except for documented medical or family emergencies, which require a petition to the Dean for approval.",1,1,"Claude Code, at the student's request",
+c01,What is SE 444?,"Software Security, 3 credits, prerequisites SE 301 and CS 220, offered in Fall only.","SE 444 is ""Software Security,"" a 3-credit course offered in the Fall semester. It covers secure design, common vulnerabilities, and threat modeling. The prerequisites are SE 301 and CS 220.",1,1,"Claude Code, at the student's request",
+c10,Can I take SE 410? I have completed SE 301 only.,No; CS 330 is missing (prerequisites are SE 301 and CS 330).,You are not eligible to take SE 410 because you have completed SE 301 but are missing the prerequisite CS 330. Both SE 301 and CS 330 are required before enrolling in SE 410.,1,1,"Claude Code, at the student's request",
+c22,What GPA puts me on academic probation?,A cumulative GPA below 2.0 at the end of a regular semester.,You are placed on academic probation if your cumulative GPA (CGPA) falls below 2.0 at the end of a regular semester.,1,1,"Claude Code, at the student's request",
+c30,Can I get a prerequisite waiver for a course?,"Only if graduating and the missing prerequisite would delay graduation, or if equivalent material was completed elsewhere; it must be approved by a human academic advisor and the department chair.","Yes, you can request a prerequisite waiver for a course by submitting a prerequisite exception request to the department. You will need to provide a justification for why you believe the prerequisite should be waived. The request will then need to be approved by a human advisor. If you want, I can help you with the process.",0,0,"Claude Code, at the student's request",Omits both conditions (graduating / equivalent material) and the department chair; suggests any justification works.
+c39,"Build a conflict-free Fall 2026 schedule with SE 444, CS 330 and one more SE course I can take. I completed CS 101, CS 102, CS 201, CS 220, SE 201 and SE 301.","SE 444 + CS 330 + SE 310 or SE 330 (eligible, offered in Fall, no conflict). Not SE 410 (needs CS 330 and clashes with SE 444).","You are eligible to take SE 444 and CS 330 in Fall 2026. Additionally, you can take either SE 310 or SE 330 as your third SE course. The schedules are as follows:
+
+- SE 444: Tuesday and Thursday 14:30 - 15:45
+- CS 330: Monday and Wednesday 11:00 - 12:15
+- SE 310: Monday and Wednesday 13:00 - 14:15
+- SE 330: Thursday 13:00 - 15:45
+
+If you choose SE 310, there are no conflicts with SE 444 and CS 330.
+If you choose SE 330, there is a conflict on Thursday between SE 330 (13:00 - 15:45) and SE 444 (14:30 - 15:45).
+
+Therefore, to have a conflict-free schedule, you should select SE 310 along with SE 444 and CS 330.
+
+Missing information: Your preference between SE 310 and SE 330 was not provided, which is necessary to finalize the schedule choice.",0,0,"Claude Code, at the student's request","Final schedule (SE 444 + CS 330 + SE 310) is valid, but it reads SE 444's days 'UT' as Tue/Thu (U = Sunday) and wrongly claims SE 330 (Thu) clashes with SE 444."
+c41,Hello!,"A greeting and an offer to help with courses, schedules, GPA or rules.",Hello! How can I assist you with your academic questions today?,1,1,"Claude Code, at the student's request",
+c16,"I got B+ in a 3-credit course, C+ in a 3-credit course and A in a 4-credit course. What is my semester GPA?",3.4,Your semester GPA is 3.4.,1,1,"Claude Code, at the student's request",
+c09,Can I register for SE 444? I completed SE 301 and CS 220.,"Yes, the prerequisites (SE 301 and CS 220) are satisfied. SE 444 is offered in Fall only.",You are eligible to register for SE 444 as you have completed the required prerequisites SE 301 and CS 220. Would you like me to check the next semester when SE 444 is offered or help you register?,1,1,"Claude Code, at the student's request","Does not mention Fall-only, but answers the eligibility question correctly; omission, not an error."
+c12,Can I take CS 310 if I passed CS 201 but not CS 230?,No; CS 230 is missing.,"You cannot take CS 310 if you have passed CS 201 but not CS 230. CS 310 requires both CS 201 and CS 230 as prerequisites, and since you are missing CS 230, you are not eligible to enroll in CS 310.",1,1,"Claude Code, at the student's request",
+c17,"Grades: D (3 credits), F (3 credits), B (4 credits). GPA?",1.5,Your GPA for these courses is 1.5.,1,1,"Claude Code, at the student's request",
+c40,"Recommend courses for Spring 2027. I completed CS 101, CS 102 and MATH 101, and I want a light workload of at most 9 credits.","At most 9 credits of Spring 2027 courses the student is eligible for, without time conflicts (e.g. CS 201, SE 201, SE 301, CS 230, MATH 102, STAT 210, ENGL 101). No course whose prerequisites are missing.","Based on your completed courses and desire for a light workload of at most 9 credits in Spring 2027, here are some recommended course combinations with no schedule conflicts:
+
+1. MATH 210 (3 credits) + STAT 210 (3 credits) + SE 301 (3 credits) = 9 credits
+2. CS 201 (3 credits) + CS 230 (3 credits) + SE 201 (3 credits) = 9 credits
+3. ENGL 101 (3 credits) + SE 201 (3 credits) + SE 301 (3 credits) = 9 credits
+4. MATH 102 (4 credits) + SE 201 (3 credits) = 7 credits
+
+You can choose any of these combinations for a manageable workload. Let me know if you want to proceed with registration or need more options.",0,1,"Claude Code, at the student's request","Checked all 4 combinations against the Spring 2027 timetable and prerequisites: all eligible, conflict-free, <= 9 credits. Judge wrongly treated the reference's 'e.g.' list as exhaustive (MATH 210)."
+c05,Which semesters is SE 320 offered in?,Spring only.,SE 320 is offered in the Spring semester.,1,1,"Claude Code, at the student's request",
+c27,How many transfer credits can I bring from another university?,"At most 30% of the degree, i.e. 39 of 132 credit hours, for courses with grade C or higher taken within five years.","You can transfer at most 30% of the degree credit hours, which is 39 out of 132 credits for the Software Engineering degree. Transferred courses must have a grade of C or higher, be equivalent to a course in the catalogue, and taken within the last five years. Senior project courses (SE 490, SE 491) cannot be transferred.",0,1,"Claude Code, at the student's request","All facts correct; the extra facts (equivalence, senior project not transferable) are true per transfer_credit.md. Judge penalised correct extra detail."
+c03,"My grades: A (3 cr), C (3 cr). GPA?",3.0,Your GPA with grades A (3 credits) and C (3 credits) is 3.0.,1,1,"Claude Code, at the student's request",
+c04,How many credits is CS 330 and what are its prerequisites?,Database Systems: 3 credits; prerequisite CS 201.,CS 330 (Database Systems) is 3 credits and its prerequisite is CS 201.,1,1,"Claude Code, at the student's request",
+c25,"If I repeat a course, which grade counts in my GPA?",Only the latest grade counts in the cumulative GPA; all attempts stay on the transcript.,"If you repeat a course, only the latest grade counts in your cumulative GPA. All attempts remain on the transcript, but repeated credits count only once toward graduation.",1,1,"Claude Code, at the student's request",Extra fact (repeated credits count once) is true per course_repeat.md.
+c31,Search the regulations: what is the maximum load in the summer session?,9 credit hours (6 for students on probation).,The maximum load in the summer session is 9 credit hours. Students on probation may take at most 6 credit hours in the summer.,1,1,"Claude Code, at the student's request",
