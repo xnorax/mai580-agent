@@ -1,0 +1,513 @@
+{
+  "versions": {
+    "no RAG (S07)": [
+      {
+        "id": "p01",
+        "hit": false,
+        "cited_ok": false,
+        "grounded": false,
+        "unknown_ok": null,
+        "tokens": 619,
+        "answer": "University policies on withdrawing from a course after week 10 vary by institution. Typically, many universities have a deadline around week 10 or earlier for withdrawing with a \"W\" grade on your transcript. After that deadline, withdrawals may not be permitted, or may require special approval, such as from the academic dean or registrar, and might involve extenuating circumstances.\n\nTo give you accurate guidance, please check your university's academic calendar or student handbook for the official withdrawal deadlines and procedures. Alternatively, you can contact your academic advisor or the registrar's office directly to inquire about withdrawing after week 10."
+      },
+      {
+        "id": "p02",
+        "hit": false,
+        "cited_ok": false,
+        "grounded": false,
+        "unknown_ok": null,
+        "tokens": 509,
+        "answer": "The normal credit load per semester typically ranges from 12 to 18 credit hours, with 15 credits often considered a full-time course load. However, this can vary depending on your university's specific policies and your program of study. It's best to check your university's academic guidelines or consult your academic advisor for the exact credit load expectations."
+      },
+      {
+        "id": "p03",
+        "hit": false,
+        "cited_ok": false,
+        "grounded": false,
+        "unknown_ok": null,
+        "tokens": 519,
+        "answer": "Whether you can take 21 credits depends on your university's specific policies. Many universities have a maximum credit limit per semester, often around 18 credits, but some allow students to take more with special permission. I recommend checking your university's academic regulations or contacting your academic advisor or registrar's office to see if you can enroll in 21 credits and if any approval is needed."
+      },
+      {
+        "id": "p04",
+        "hit": false,
+        "cited_ok": false,
+        "grounded": false,
+        "unknown_ok": null,
+        "tokens": 838,
+        "answer": "The specific grade required in an SE prerequisite course depends on the particular course and program policies. Typically, a minimum grade of C or higher is needed to satisfy a prerequisite, but this can vary.\n\nIf you provide the course code of the SE prerequisite you are asking about, I can check the exact requirement for you."
+      },
+      {
+        "id": "p05",
+        "hit": false,
+        "cited_ok": false,
+        "grounded": false,
+        "unknown_ok": null,
+        "tokens": 612,
+        "answer": "Academic dismissal typically occurs when a student fails to meet the university's minimum academic standards over a specified period. This often involves maintaining a minimum cumulative GPA or completing a certain percentage of attempted courses. For example, if your cumulative GPA falls below the required threshold for two consecutive semesters, or if you fail to pass a set number of credits, you may be subject to academic dismissal. However, the exact criteria and process can vary by institution. I recommend checking your university's academic policies or student handbook for the specific rules regarding academic dismissal at your school. If you provide your university's name, I can offer more detailed information."
+      },
+      {
+        "id": "p06",
+        "hit": false,
+        "cited_ok": false,
+        "grounded": true,
+        "unknown_ok": null,
+        "tokens": 830,
+        "answer": "The GPA is calculated by assigning each course a grade point value based on the letter grade (A, B+, B, C+, C, D+, D, F) and then computing the weighted average of these grade points, weighted by the credit hours of each course. The result is the Grade Point Average (GPA)."
+      },
+      {
+        "id": "p07",
+        "hit": false,
+        "cited_ok": false,
+        "grounded": false,
+        "unknown_ok": null,
+        "tokens": 611,
+        "answer": "University policies on repeating a course you have already passed with a grade of C can vary. Generally, many universities allow students to repeat a course to improve their grade, but the original grade may or may not be replaced in your GPA calculation depending on the institution's rules.\n\nTo give you a precise answer, please check your university's academic regulations or student handbook. Alternatively, you can contact your academic advisor or the registrar's office. They can inform you whether repeating a passed course is permitted, how it affects your transcript and GPA, and any deadlines or procedures you need to follow."
+      },
+      {
+        "id": "p08",
+        "hit": false,
+        "cited_ok": false,
+        "grounded": false,
+        "unknown_ok": null,
+        "tokens": 621,
+        "answer": "Whether a dropped course appears on your transcript depends on your university's specific policies. Generally:\n\n- If you drop a course before the official add/drop deadline, the course usually does not appear on your transcript.\n- If you withdraw from a course after the add/drop deadline but before the withdrawal deadline, the course may appear on your transcript with a \"W\" grade, indicating withdrawal.\n- Dropping after the withdrawal deadline might result in a failing grade or other penalties.\n\nI recommend checking your university's academic calendar and policies or contacting the registrar's office for precise information about how dropped courses are recorded on transcripts at your institution."
+      },
+      {
+        "id": "p09",
+        "hit": false,
+        "cited_ok": false,
+        "grounded": false,
+        "unknown_ok": null,
+        "tokens": 594,
+        "answer": "The absence limit before receiving a DN (Did Not Pass) grade varies depending on your university's specific attendance policy and the course regulations. Typically, many universities set a maximum absence threshold\u2014often around 20-25% of total classes\u2014beyond which a student may be assigned a DN or equivalent failing grade.\n\nTo provide you with accurate information, please check your course syllabus or the student handbook for your university's attendance rules. Alternatively, you can contact your academic advisor or the registrar's office for the exact absence limit applicable to your program."
+      },
+      {
+        "id": "p10",
+        "hit": false,
+        "cited_ok": false,
+        "grounded": false,
+        "unknown_ok": null,
+        "tokens": 542,
+        "answer": "Whether you need an internship to graduate depends on your specific university program and department requirements. Some programs require a mandatory internship or practicum as part of the curriculum, while others may offer it as an optional opportunity for practical experience.\n\nTo get a definitive answer, please check your program handbook or contact your academic advisor or the department office. If you tell me your major or program, I can help look up the typical requirements for you."
+      },
+      {
+        "id": "p11",
+        "hit": false,
+        "cited_ok": false,
+        "grounded": false,
+        "unknown_ok": null,
+        "tokens": 682,
+        "answer": "Whether a senior project can be transferred from another university depends on your university's specific policies. Generally, most universities require that senior projects be completed under their own supervision to ensure academic standards and integrity. However, some institutions may allow transfer credits or recognize equivalent work completed elsewhere, subject to evaluation.\n\nI recommend you:\n\n1. Check your university's academic regulations or student handbook regarding senior projects and transfer credits.\n2. Contact your academic advisor or the registrar's office to inquire about the possibility and process for transferring a senior project.\n3. Prepare documentation of your project from the other university, such as a project report, supervisor evaluations, and course descriptions, to support your request.\n\nIf you provide me with your university's name, I can help look up the relevant policies."
+      },
+      {
+        "id": "p12",
+        "hit": false,
+        "cited_ok": false,
+        "grounded": false,
+        "unknown_ok": null,
+        "tokens": 558,
+        "answer": "If you don't finish the requirements for an incomplete grade within the time frame set by your university (often by the end of the next semester or within a specified deadline), the incomplete grade typically converts to a failing grade or a default grade as determined by your institution's policies. This can negatively impact your GPA and academic standing. It's important to check your university's specific rules and communicate with your instructor or academic advisor to understand deadlines and options for completing the work."
+      },
+      {
+        "id": "p13",
+        "hit": false,
+        "cited_ok": false,
+        "grounded": false,
+        "unknown_ok": null,
+        "tokens": 581,
+        "answer": "The number of credits you can take in the summer term depends on your university's specific policies. Typically, many universities allow students to enroll in anywhere from 6 to 12 credits during the summer session, but this can vary.\n\nTo give you accurate information, could you please tell me which university you attend? Alternatively, you can check your university's academic calendar or registrar's website, where summer session credit limits are usually outlined. If you have any holds or special circumstances, those might also affect your maximum allowed credits."
+      },
+      {
+        "id": "p14",
+        "hit": false,
+        "cited_ok": false,
+        "grounded": false,
+        "unknown_ok": null,
+        "tokens": 523,
+        "answer": "The GPA requirement for the President's List can vary by university. Typically, students need to achieve a semester GPA of around 3.8 to 4.0 on a 4.0 scale, often with a minimum number of credit hours completed that term. To provide you with the exact requirement, could you please tell me which university you are attending?"
+      },
+      {
+        "id": "p15",
+        "hit": false,
+        "cited_ok": false,
+        "grounded": false,
+        "unknown_ok": null,
+        "tokens": 452,
+        "answer": "Registration dates vary by institution. Please check your university's academic calendar or student portal for the exact registration opening date for next semester. If you tell me your school, I can help find the specific date."
+      },
+      {
+        "id": "p16",
+        "hit": null,
+        "cited_ok": null,
+        "grounded": false,
+        "unknown_ok": true,
+        "tokens": 429,
+        "answer": "Tuition fees per credit hour vary by institution. Please provide the name of your university or college so I can give you the exact amount."
+      },
+      {
+        "id": "p17",
+        "hit": null,
+        "cited_ok": null,
+        "grounded": false,
+        "unknown_ok": true,
+        "tokens": 478,
+        "answer": "Campus parking policies vary by university, but generally include designated parking zones, permit requirements, and restrictions on certain areas. For specific details, check your university\u2019s official website or contact the campus parking office. If you tell me your school, I can provide more precise information."
+      },
+      {
+        "id": "p18",
+        "hit": null,
+        "cited_ok": null,
+        "grounded": false,
+        "unknown_ok": true,
+        "tokens": 466,
+        "answer": "The number of books you can borrow depends on your library membership type. Typically, students can borrow 5 to 10 books at a time. Check your library\u2019s website or ask at the help desk for the exact limit."
+      }
+    ],
+    "workflow RAG (S08)": [
+      {
+        "id": "p01",
+        "hit": true,
+        "cited_ok": true,
+        "grounded": true,
+        "unknown_ok": null,
+        "tokens": 1031,
+        "answer": "Withdrawal from a course after the end of week 10 is not permitted, except in the case of a documented medical or family emergency. In such cases, the student must submit a petition with evidence to the Dean of the college, who may approve a late withdrawal. If approved, the late withdrawal applies to all courses in that semester [withdrawal.md]."
+      },
+      {
+        "id": "p02",
+        "hit": true,
+        "cited_ok": true,
+        "grounded": true,
+        "unknown_ok": null,
+        "tokens": 830,
+        "answer": "The normal credit load in a regular semester is 12 to 18 credit hours [credit_load.md]."
+      },
+      {
+        "id": "p03",
+        "hit": true,
+        "cited_ok": true,
+        "grounded": true,
+        "unknown_ok": null,
+        "tokens": 969,
+        "answer": "You can take up to 21 credit hours only if your cumulative GPA is 3.5 or higher and your academic advisor approves the overload in writing. Additionally, if you are a graduating student expected to graduate at the end of the semester, you may take up to 21 credit hours with a cumulative GPA of 2.0 or higher, with the approval of the department chair [credit_load.md]."
+      },
+      {
+        "id": "p04",
+        "hit": false,
+        "cited_ok": false,
+        "grounded": false,
+        "unknown_ok": null,
+        "tokens": 881,
+        "answer": "The specific grade required in an SE prerequisite course depends on the course and program policies. Typically, a passing grade (often C or higher) is needed to satisfy a prerequisite, but some courses or programs may require a higher grade.\n\nWould you like me to check the prerequisite grade requirement for a specific SE course?"
+      },
+      {
+        "id": "p05",
+        "hit": true,
+        "cited_ok": true,
+        "grounded": true,
+        "unknown_ok": null,
+        "tokens": 992,
+        "answer": "You are academically dismissed if you remain on academic probation for three consecutive regular semesters. Academic probation occurs when your cumulative GPA (CGPA) falls below 2.0 at the end of a regular semester. While on probation, you have certain restrictions such as registering for at most 12 credit hours, meeting your academic advisor at least twice during the semester, and not holding student-government positions. If you stay on probation for three consecutive regular semesters, you will be academically dismissed. You may appeal the dismissal once to the Academic Council within two weeks of the decision [academic_probation.md]."
+      },
+      {
+        "id": "p06",
+        "hit": true,
+        "cited_ok": false,
+        "grounded": true,
+        "unknown_ok": null,
+        "tokens": 2018,
+        "answer": "The GPA is calculated as the sum of (grade points \u00d7 credit hours) divided by the total credit hours attempted with a letter grade. Grade points are assigned as follows: A=4.0, B+=3.5, B=3.0, C+=2.5, C=2.0, D+=1.5, D=1.0, F=0.0. Grades W, I, and P do not affect GPA."
+      },
+      {
+        "id": "p07",
+        "hit": true,
+        "cited_ok": true,
+        "grounded": true,
+        "unknown_ok": null,
+        "tokens": 774,
+        "answer": "No, you may not repeat a course you passed with a grade of C or higher for grade improvement. Only courses with grades of D, D+, or F may be repeated [course_repeat.md]."
+      },
+      {
+        "id": "p08",
+        "hit": true,
+        "cited_ok": true,
+        "grounded": true,
+        "unknown_ok": null,
+        "tokens": 925,
+        "answer": "No, a dropped course does not appear on the transcript. This applies if the course is dropped during the add/drop period, which is the first week of a regular semester (or the first three days of the summer session) [add_drop.md]."
+      },
+      {
+        "id": "p09",
+        "hit": true,
+        "cited_ok": true,
+        "grounded": true,
+        "unknown_ok": null,
+        "tokens": 1061,
+        "answer": "You receive the grade DN (Denied) if you miss more than 25% of the class meetings of a course without an accepted excuse. DN counts as F in the GPA [attendance.md]."
+      },
+      {
+        "id": "p10",
+        "hit": true,
+        "cited_ok": true,
+        "grounded": true,
+        "unknown_ok": null,
+        "tokens": 1035,
+        "answer": "Yes, you need to complete 8 weeks of approved summer internship to graduate with a BSc in Software Engineering [graduation_requirements.md]."
+      },
+      {
+        "id": "p11",
+        "hit": true,
+        "cited_ok": true,
+        "grounded": true,
+        "unknown_ok": null,
+        "tokens": 993,
+        "answer": "No, senior project courses (SE 490, SE 491) cannot be transferred from another university [transfer_credit.md]."
+      },
+      {
+        "id": "p12",
+        "hit": true,
+        "cited_ok": true,
+        "grounded": true,
+        "unknown_ok": null,
+        "tokens": 964,
+        "answer": "If you do not complete the remaining work for an Incomplete (I) grade within the first six weeks of the next regular semester, the I grade automatically becomes an F [incomplete_grade.md]."
+      },
+      {
+        "id": "p13",
+        "hit": true,
+        "cited_ok": true,
+        "grounded": true,
+        "unknown_ok": null,
+        "tokens": 868,
+        "answer": "In the summer session, the maximum load is 9 credit hours. Additionally, students on probation may take at most 6 credit hours during the summer session [summer_session.md][credit_load.md]."
+      },
+      {
+        "id": "p14",
+        "hit": true,
+        "cited_ok": true,
+        "grounded": true,
+        "unknown_ok": null,
+        "tokens": 1052,
+        "answer": "You need a semester GPA of 3.75 or higher to be placed on the President's List, provided you complete at least 15 credit hours with letter grades in that semester, have no F, DN, or I grade, and have no disciplinary sanction [deans_list.md]."
+      },
+      {
+        "id": "p15",
+        "hit": false,
+        "cited_ok": false,
+        "grounded": false,
+        "unknown_ok": null,
+        "tokens": 450,
+        "answer": "Registration dates vary by institution. Please check your university's academic calendar or student portal for the exact registration opening date for next semester. If you provide your school name, I can help look it up."
+      },
+      {
+        "id": "p16",
+        "hit": null,
+        "cited_ok": null,
+        "grounded": false,
+        "unknown_ok": true,
+        "tokens": 425,
+        "answer": "Tuition fees per credit hour vary by institution. Please provide your university or program name so I can give you the exact amount."
+      },
+      {
+        "id": "p17",
+        "hit": null,
+        "cited_ok": null,
+        "grounded": false,
+        "unknown_ok": true,
+        "tokens": 478,
+        "answer": "Campus parking policies vary by institution, but generally include designated parking zones, permit requirements, and restrictions on certain areas. For specific details, check your university\u2019s official website or contact the campus parking office. If you tell me your school, I can provide more precise information."
+      },
+      {
+        "id": "p18",
+        "hit": null,
+        "cited_ok": null,
+        "grounded": false,
+        "unknown_ok": true,
+        "tokens": 464,
+        "answer": "The number of books you can borrow depends on your library membership type. Typically, students can borrow 5-10 books at a time. Check your library\u2019s website or ask at the help desk for the exact limit."
+      }
+    ],
+    "agentic RAG (search_policies tool)": [
+      {
+        "id": "p01",
+        "hit": true,
+        "cited_ok": false,
+        "grounded": true,
+        "unknown_ok": null,
+        "tokens": 1372,
+        "answer": "You cannot withdraw from a course after the end of week 10, except in cases of documented medical or family emergencies with an approved petition by the Dean."
+      },
+      {
+        "id": "p02",
+        "hit": true,
+        "cited_ok": false,
+        "grounded": true,
+        "unknown_ok": null,
+        "tokens": 1348,
+        "answer": "The normal credit load per regular semester is 12 to 18 credit hours. A student registered for fewer than 12 credit hours is considered part-time."
+      },
+      {
+        "id": "p03",
+        "hit": true,
+        "cited_ok": false,
+        "grounded": true,
+        "unknown_ok": null,
+        "tokens": 1406,
+        "answer": "You may take up to 21 credits only if your cumulative GPA is 3.5 or higher and your academic advisor approves the overload in writing. If you are a graduating student with a GPA of 2.0 or higher, you may also take up to 21 credits with the department chair's approval. Students on probation may take at most 12 credits."
+      },
+      {
+        "id": "p04",
+        "hit": false,
+        "cited_ok": false,
+        "grounded": false,
+        "unknown_ok": null,
+        "tokens": 486,
+        "answer": "The specific grade required in an SE prerequisite course depends on the course and program policies. Typically, a passing grade (often C or higher) is needed to satisfy a prerequisite, but some courses or programs may require a higher grade.\n\nWould you like me to check the prerequisite grade requirement for a specific SE course? If yes, please provide the course code."
+      },
+      {
+        "id": "p05",
+        "hit": true,
+        "cited_ok": false,
+        "grounded": true,
+        "unknown_ok": null,
+        "tokens": 1395,
+        "answer": "You are academically dismissed if you remain on academic probation for three consecutive regular semesters. You may appeal the dismissal once to the Academic Council within two weeks of the decision."
+      },
+      {
+        "id": "p06",
+        "hit": true,
+        "cited_ok": false,
+        "grounded": true,
+        "unknown_ok": null,
+        "tokens": 1592,
+        "answer": "The GPA is calculated as the sum of (grade points \u00d7 credit hours) divided by the total credit hours attempted with a letter grade. Grade points are assigned as follows: A=4.0, B+=3.5, B=3.0, C+=2.5, C=2.0, D+=1.5, D=1.0, F=0.0. Grades W, I, and P are not included in the GPA."
+      },
+      {
+        "id": "p07",
+        "hit": true,
+        "cited_ok": false,
+        "grounded": true,
+        "unknown_ok": null,
+        "tokens": 1282,
+        "answer": "You may not repeat a course you passed with a grade of C or higher for grade improvement. Only courses with grades D, D+, or F can be repeated."
+      },
+      {
+        "id": "p08",
+        "hit": true,
+        "cited_ok": false,
+        "grounded": true,
+        "unknown_ok": null,
+        "tokens": 1339,
+        "answer": "A dropped course does not appear on your transcript."
+      },
+      {
+        "id": "p09",
+        "hit": true,
+        "cited_ok": false,
+        "grounded": true,
+        "unknown_ok": null,
+        "tokens": 1426,
+        "answer": "The absence limit before you get a DN (Denied) grade is missing more than 25% of the class meetings of a course without an accepted excuse. DN counts as an F in the GPA."
+      },
+      {
+        "id": "p10",
+        "hit": true,
+        "cited_ok": false,
+        "grounded": true,
+        "unknown_ok": null,
+        "tokens": 1563,
+        "answer": "Yes, to graduate with a BSc in Software Engineering, you must complete 8 weeks of an approved summer internship."
+      },
+      {
+        "id": "p11",
+        "hit": true,
+        "cited_ok": false,
+        "grounded": true,
+        "unknown_ok": null,
+        "tokens": 1518,
+        "answer": "The senior project courses (SE 490, SE 491) cannot be transferred from another university."
+      },
+      {
+        "id": "p12",
+        "hit": true,
+        "cited_ok": false,
+        "grounded": true,
+        "unknown_ok": null,
+        "tokens": 1537,
+        "answer": "If you don't finish the work for an incomplete grade (I) within the first six weeks of the next regular semester, the I automatically becomes an F. The incomplete grade is given when at least 75% of the coursework is done but cannot be finished due to a documented emergency. The I grade does not affect GPA until replaced by a letter grade and does not count as a passed prerequisite until the final grade is recorded."
+      },
+      {
+        "id": "p13",
+        "hit": true,
+        "cited_ok": false,
+        "grounded": true,
+        "unknown_ok": null,
+        "tokens": 1346,
+        "answer": "In the summer session, you can take a maximum of 9 credit hours. If you are on academic probation, you may take at most 6 credit hours."
+      },
+      {
+        "id": "p14",
+        "hit": true,
+        "cited_ok": false,
+        "grounded": true,
+        "unknown_ok": null,
+        "tokens": 1524,
+        "answer": "To be placed on the President's List for a regular semester, you need to earn a semester GPA of 3.75 or higher, complete at least 15 credit hours with letter grades in that semester, have no F, DN, or I grade, and have no disciplinary sanction."
+      },
+      {
+        "id": "p15",
+        "hit": true,
+        "cited_ok": false,
+        "grounded": true,
+        "unknown_ok": null,
+        "tokens": 1521,
+        "answer": "Registration for the next semester opens in week 12 of the current semester. Students register in order of earned credit hours: seniors first, then juniors, sophomores, and freshmen."
+      },
+      {
+        "id": "p16",
+        "hit": null,
+        "cited_ok": null,
+        "grounded": false,
+        "unknown_ok": true,
+        "tokens": 1377,
+        "answer": "The search did not return specific information about the tuition fee per credit hour. I do not know the tuition fee per credit hour."
+      },
+      {
+        "id": "p17",
+        "hit": null,
+        "cited_ok": null,
+        "grounded": false,
+        "unknown_ok": true,
+        "tokens": 1424,
+        "answer": "I could not find specific information about the parking policy on campus in the university regulations. You may want to check the university's official website or contact campus administration for details on parking."
+      },
+      {
+        "id": "p18",
+        "hit": null,
+        "cited_ok": null,
+        "grounded": false,
+        "unknown_ok": true,
+        "tokens": 442,
+        "answer": "I don't have information about the library borrowing limits. You may want to check with your university library directly or their website for borrowing policies."
+      }
+    ]
+  },
+  "chunks": [
+    [
+      400,
+      "15/15",
+      "15/15"
+    ],
+    [
+      800,
+      "14/15",
+      "15/15"
+    ],
+    [
+      1600,
+      "15/15",
+      "15/15"
+    ]
+  ]
+}

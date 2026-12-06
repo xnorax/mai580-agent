@@ -1,0 +1,18 @@
+{"id": "p01", "input": "Can I withdraw from a course after week 10?", "source": "withdrawal.md"}
+{"id": "p02", "input": "What is the normal credit load per semester?", "source": "credit_load.md"}
+{"id": "p03", "input": "Can I take 21 credits?", "source": "credit_load.md"}
+{"id": "p04", "input": "What grade do I need in an SE prerequisite?", "source": "prerequisites.md"}
+{"id": "p05", "input": "When am I academically dismissed?", "source": "academic_probation.md"}
+{"id": "p06", "input": "How is the GPA calculated?", "source": "grading_gpa.md"}
+{"id": "p07", "input": "Can I repeat a course I passed with a C?", "source": "course_repeat.md"}
+{"id": "p08", "input": "Does a dropped course appear on my transcript?", "source": "add_drop.md"}
+{"id": "p09", "input": "What is the absence limit before I get DN?", "source": "attendance.md"}
+{"id": "p10", "input": "Do I need an internship to graduate?", "source": "graduation_requirements.md"}
+{"id": "p11", "input": "Can the senior project be transferred from another university?", "source": "transfer_credit.md"}
+{"id": "p12", "input": "What happens if I don't finish an incomplete grade?", "source": "incomplete_grade.md"}
+{"id": "p13", "input": "How many credits can I take in summer?", "source": "summer_session.md"}
+{"id": "p14", "input": "What GPA do I need for the President's List?", "source": "deans_list.md"}
+{"id": "p15", "input": "When does registration open for next semester?", "source": "registration.md"}
+{"id": "p16", "input": "What is the tuition fee per credit hour?", "source": null}
+{"id": "p17", "input": "What is the parking policy on campus?", "source": null}
+{"id": "p18", "input": "How many books can I borrow from the library?", "source": null}
