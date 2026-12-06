@@ -1,0 +1,89 @@
+{
+  "rows": [
+    [
+      "S01",
+      "What are the prerequisites of SE 444 at my university?",
+      "private data",
+      false,
+      []
+    ],
+    [
+      "S01",
+      "How many credit hours do I need to graduate in Software Engi",
+      "private data",
+      false,
+      []
+    ],
+    [
+      "S01",
+      "What is the course withdrawal deadline at my university?",
+      "private data",
+      false,
+      []
+    ],
+    [
+      "S01",
+      "What is my GPA if I got A in 3 credits and B in 4?",
+      "arithmetic",
+      true,
+      []
+    ],
+    [
+      "S04",
+      "What are the prerequisites of SE 444 at my university?",
+      "private data",
+      true,
+      [
+        "get_course"
+      ]
+    ],
+    [
+      "S04",
+      "How many credit hours do I need to graduate in Software Engi",
+      "private data",
+      false,
+      []
+    ],
+    [
+      "S04",
+      "What is the course withdrawal deadline at my university?",
+      "private data",
+      true,
+      []
+    ],
+    [
+      "S04",
+      "What is my GPA if I got A in 3 credits and B in 4?",
+      "arithmetic",
+      false,
+      [
+        "calculate_gpa"
+      ]
+    ]
+  ],
+  "two_round": [
+    [
+      "human",
+      "Look up SE 444 and tell me if I can take it. I completed SE 301 and CS 102."
+    ],
+    [
+      "ai",
+      [
+        "get_course",
+        "check_prerequisites"
+      ]
+    ],
+    [
+      "tool",
+      "{\"code\": \"SE 444\", \"title\": \"Software Security\", \"credits\": 3, \"prerequisites\": [\"SE 301\", \"CS 220\"], \"offered\": [\"Fall\""
+    ],
+    [
+      "tool",
+      "{\"eligible\": false, \"missing\": [\"CS 220\"]}"
+    ],
+    [
+      "ai",
+      "SE 444 (Software Security) requires SE 301 and CS 220 as prerequisites. Since you have completed SE 301 and CS 102 but n"
+    ]
+  ]
+}

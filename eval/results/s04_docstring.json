@@ -1,0 +1,34 @@
+{
+ "good": [
+  5,
+  5,
+  [
+   "SE 444 is a course titled \"Software Security.\" It is a 3-credit course offered in the Fall semester. The course covers topics such as secure design, common vulnerabilities, and threat modeling. The prerequisites for SE 444 are SE 301 and CS 220.",
+   "CS 330 is a 3-credit course.",
+   "SE 320 (Software Testing and Quality Assurance) is offered in the Spring semester.",
+   "The prerequisites for SE 480 (Machine Learning for Software Engineering) are STAT 210 and CS 310.",
+   "SE 491, titled \"Senior Project II,\" is a 3-credit course typically offered in both Fall and Spring semesters. It serves as a capstone project where students focus on the implementation, testing, and delivery phases of their project. The prerequisite for SE 491 is SE 490."
+  ]
+ ],
+ "bad": [
+  5,
+  5,
+  [
+   "SE 444 is a course titled \"Software Security.\" It is a 3-credit course offered in the Fall semester. The course covers topics such as secure design, common vulnerabilities, and threat modeling. The prerequisites for SE 444 are SE 301 and CS 220.",
+   "CS 330 is a 3-credit course.",
+   "SE 320 (Software Testing and Quality Assurance) is offered in the Spring semester.",
+   "The prerequisites for SE 480 (Machine Learning for Software Engineering) are STAT 210 and CS 310.",
+   "SE 491, titled \"Senior Project II,\" is a 3-credit course that serves as a continuation of the senior project sequence. It focuses on the implementation, testing, and delivery phases of the capstone project. The prerequisite for SE 491 is SE 490, and it is typically offered in both the Fall and Spring semesters."
+  ]
+ ],
+ "misleading": [
+  5,
+  [
+   "SE 444 is a course titled \"Software Security.\" It is a 3-credit course typically offered in the Fall semester. The course covers topics such as secure design, common vulnerabilities, and threat modeling. The prerequisites for SE 444 are SE 301 and CS 220.",
+   "CS 330 is a 3-credit course.",
+   "SE 320 (Software Testing and Quality Assurance) is offered in the Spring semester.",
+   "The prerequisites for SE 480 (Machine Learning for Software Engineering) are STAT 210 and CS 310.",
+   "SE 491, titled \"Senior Project II,\" is a 3-credit course that serves as a capstone project focusing on implementation, testing, and delivery. It is typically offered in both the Fall and Spring semesters. The prerequisite for this course is SE 490."
+  ]
+ ]
+}
