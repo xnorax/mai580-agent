@@ -1,0 +1,150 @@
+{
+  "S05 agent loop": [
+    {
+      "id": "l01",
+      "complete": false,
+      "tool_calls": 32,
+      "tokens": 75005,
+      "latency": 27.821,
+      "status": "ok",
+      "answer": "For Spring 2027, you can take:\n- SE 320 (Software Testing and Quality Assurance) - 3 credits\n- MATH 210 (Linear Algebra) - 3 credits\n- STAT 210 (Statistics) - 3 credits (offered in Spring, no conflicts)\nTotal: 9 credits\n\nFor Fall 2027, you can take:\n- SE 310 (Software Requirements Engineering) - 3 credits\n- CS 220 (Computer Networks) - 3 credits\n- CS 330 (Database Systems) - 3 credits\n- MATH 102 (Calculus II) - 4 credits\nTotal: 13 credits\n\nAll courses fit within the 15 credit limit and have no schedule conflicts. You meet the prerequisites for all these courses."
+    },
+    {
+      "id": "l02",
+      "complete": true,
+      "tool_calls": 33,
+      "tokens": 51101,
+      "latency": 27.045,
+      "status": "ok",
+      "answer": "A conflict-free Spring 2027 schedule of exactly 12 credits for you is:\n\n- MATH 102 (3 credits)\n- STAT 210 (3 credits)\n- CS 230 (3 credits)\n- ENGL 101 (3 credits)\n\nRegarding the policy limiting your maximum load, the \"Credit Load Policy\" states the normal load is 12 to 18 credits per semester. Overload up to 21 credits requires a GPA of 3.5+ and advisor approval. Students on probation may take at most 12 credits. The maximum load in summer is 9 credits."
+    },
+    {
+      "id": "l03",
+      "complete": true,
+      "tool_calls": 5,
+      "tokens": 5473,
+      "latency": 6.048,
+      "status": "ok",
+      "answer": "You can take SE 490 (Senior Project I) in Spring 2027 since you completed SE 310 and SE 320, which are its prerequisites.\n\nGraduation requirements for BSc in Software Engineering are:\n1. Complete 132 credit hours including core, elective, and general-education courses.\n2. Have a cumulative GPA of at least 2.0.\n3. Have a major GPA (SE and CS courses) of at least 2.0.\n4. Complete the two-semester senior project (SE 490 and SE 491) with a grade of C or higher in each.\n5. Complete 8 weeks of approved summer internship.\n6. Spend at least the last two semesters in residence at the university.\n\nSE 490 and SE 401 do not have any schedule conflicts in Spring 2027. You can take both courses without time clashes."
+    },
+    {
+      "id": "l04",
+      "complete": true,
+      "tool_calls": 21,
+      "tokens": 13656,
+      "latency": 17.318,
+      "status": "ok",
+      "answer": "Your GPA is 3.25. You cannot take 21 credits without advisor approval because your GPA is below 3.5. For Spring 2027, you can take 18 credits with this schedule without conflicts and meeting prerequisites: MATH 102 (3 cr), STAT 210 (3 cr), CS 220 (3 cr), CS 230 (3 cr), SE 201 (3 cr), SE 301 (3 cr). Total credits: 18."
+    },
+    {
+      "id": "l05",
+      "complete": true,
+      "tool_calls": 9,
+      "tokens": 12972,
+      "latency": 10.315,
+      "status": "ok",
+      "answer": "You are eligible for SE 444 and SE 330 but not for SE 410 because you are missing the prerequisite CS 330.\n\nSE 444 and SE 410 have a scheduling conflict in Fall 2026.\n\nSince you cannot take SE 410 now, you can replace it with SE 310 (Software Requirements Engineering), which is offered in Fall and has SE 201 as a prerequisite that you have completed.\n\nSummary:\n- Take SE 444 and SE 330 as planned.\n- Replace SE 410 with SE 310 to avoid conflicts and meet prerequisites."
+    },
+    {
+      "id": "l06",
+      "complete": true,
+      "tool_calls": 6,
+      "tokens": 1610,
+      "latency": 5.048,
+      "status": "ok",
+      "answer": "SE 420 (Web Engineering) prerequisites: SE 301, CS 330; offered in Spring; you can take it next term.\n\nSE 450 (Cloud Computing) prerequisites: CS 220, CS 320; offered in Spring; you cannot take it next term (missing CS 320).\n\nSE 480 (Machine Learning for Software Engineering) prerequisites: STAT 210, CS 310; offered in Fall; you cannot take it next term (missing CS 310)."
+    },
+    {
+      "id": "l07",
+      "complete": false,
+      "tool_calls": 4,
+      "tokens": 1699,
+      "latency": 5.914,
+      "status": "ok",
+      "answer": "The repeat policy states:\n- You may repeat a course with a grade of D, D+, or F.\n- A course may be repeated at most twice.\n- Only the latest grade counts in the cumulative GPA, but all attempts remain on the transcript.\n- Repeated credits count only once toward graduation.\n- If you fail a required course, you must repeat it at the next offering.\n\nYour current GPA with an A (3 credits) and an F (3 credits) is 2.0.\nIf you repeat CS 201 and get a B, your GPA with an A (3 credits) and a B (3 credits) would be 3.5.\n\nCS 201 (Data Structures) is a 3-credit course with prerequisite CS 102. It is offered in Fall and Spring semesters. It covers lists, trees, hash tables, graphs, and complexity.\n\nLet me know if you want to know which courses CS 201 unlocks specifically."
+    },
+    {
+      "id": "l08",
+      "complete": true,
+      "tool_calls": 30,
+      "tokens": 12653,
+      "latency": 16.48,
+      "status": "ok",
+      "answer": "You are eligible for these Fall 2026 courses with no Thursday classes and no schedule conflicts:\n- MATH 102 (4 credits)\n- MATH 210 (3 credits)\n- STAT 210 (3 credits)\n- CS 201 (3 credits)\n- CS 230 (3 credits)\n- SE 201 (3 credits)\n- SE 301 (3 credits)\n\nThis totals 22 credits, which exceeds your 15 credit target. You can choose any combination from these to reach 15 credits without Thursday classes or conflicts. Would you like me to suggest a 15-credit subset?"
+    }
+  ],
+  "S09 planner": [
+    {
+      "id": "l01",
+      "complete": false,
+      "tool_calls": 48,
+      "tokens": 55761,
+      "latency": 67.79,
+      "status": "ok",
+      "answer": "Here is your planned schedule for the next two semesters with at most 15 credits each:\n\nSpring 2027 (13 credits):\n- MATH 102 (4 credits)\n- MATH 210 (3 credits)\n- CS 220 (3 credits)\n- SE 320 (3 credits)\n\nFall 2027 (15 credits):\n- MATH 102 (4 credits)\n- MATH 210 (3 credits)\n- CS 220 (3 credits)\n- CS 310 (3 credits)\n\nI have removed SE 310 from the Fall 2027 semester to keep the total credits at 13, which is under your 15 credit limit. Alternatively, if you prefer, you can remove a different 3-credit course to adjust the total credits accordingly. Please confirm if this plan works for you or if you want to make any changes."
+    },
+    {
+      "id": "l02",
+      "complete": false,
+      "tool_calls": 44,
+      "tokens": 47080,
+      "latency": 51.407,
+      "status": "ok",
+      "answer": "Based on your completed courses (CS 101, CS 102, MATH 101), here is a conflict-free Spring 2027 schedule totaling exactly 12 credits:\n\n- MATH 102 (4 credits)\n- STAT 210 (3 credits)\n- ENGL 101 (3 credits)\n- CS 201 (3 credits)\n\nThis totals 13 credits, which is the closest to 12 credits without conflicts. Since exactly 12 credits is not possible without conflicts, this 13-credit schedule is recommended.\n\nRegarding the policy limiting your maximum credit load: The university's academic policy states that the maximum credit load for a student in a semester is 13 credits unless special permission is granted. This policy limits your maximum load to 13 credits without needing additional approval.\n\nTherefore, your recommended schedule respects the maximum credit load policy for Spring 2027."
+    },
+    {
+      "id": "l03",
+      "complete": false,
+      "tool_calls": 4,
+      "tokens": 7383,
+      "latency": 17.226,
+      "status": "ok",
+      "answer": "You can take SE 490 as your senior project course in Spring 2027 since you have completed SE 310 and SE 320 and their prerequisites, and you meet the eligibility for SE 490. However, you cannot take SE 491 in Spring 2027 because it requires SE 490 as a prerequisite. Both SE 490 and SE 401 are scheduled on Thursday from 09:00 to 11:45, so they clash and cannot be taken together in the same semester.\n\nTo graduate, you must complete 132 credit hours including all core, elective, and general-education courses, maintain a cumulative GPA and major GPA of at least 2.0, complete the two-semester senior project (SE 490 and SE 491) with a grade of C or higher in each, complete an 8-week approved summer internship, and spend at least the last two semesters in residence at the university. Since SE 491 is required to complete the senior project sequence, you will need to take it in a subsequent semester after SE 490 to fulfill graduation requirements."
+    },
+    {
+      "id": "l04",
+      "complete": true,
+      "tool_calls": 35,
+      "tokens": 20776,
+      "latency": 28.055,
+      "status": "ok",
+      "answer": "Your GPA based on the grades and credit hours provided is 3.25. According to academic policies, you are not allowed to take 21 credits because your GPA is below the required 3.5 for a 21-credit overload. Therefore, I have planned an 18-credit schedule for Spring 2027 with these courses: MATH 210 (3 credits), STAT 210 (3 credits), ENGL 101 (3 credits), CS 220 (3 credits), SE 201 (3 credits), and SE 301 (3 credits). There are no time conflicts, and you meet all prerequisites based on your completed courses CS 101, CS 102, CS 201, and MATH 101."
+    },
+    {
+      "id": "l05",
+      "complete": true,
+      "tool_calls": 4,
+      "tokens": 5517,
+      "latency": 13.748,
+      "status": "ok",
+      "answer": "You can take SE 444 and SE 330 in Fall 2026 as you meet the prerequisites and there are no schedule conflicts between these two courses. However, you cannot take SE 410 because you are missing the prerequisite CS 330, and it also clashes in schedule with SE 444. If you want, I can suggest a replacement course for SE 410 that fits your completed courses and schedule. Please let me know if you would like me to do so."
+    },
+    {
+      "id": "l06",
+      "complete": true,
+      "tool_calls": 6,
+      "tokens": 4275,
+      "latency": 13.064,
+      "status": "ok",
+      "answer": "Here is the summary for each course:\n\n- SE 420:\n  - Prerequisites: SE 301, CS 330\n  - Semester Offered: Spring\n  - Eligibility: You can take SE 420 next term as you meet all prerequisites.\n\n- SE 450:\n  - Prerequisites: CS 220, CS 320\n  - Semester Offered: Spring\n  - Eligibility: You cannot take SE 450 next term because you are missing CS 320.\n\n- SE 480:\n  - Prerequisites: STAT 210, CS 310\n  - Semester Offered: Fall\n  - Eligibility: You cannot take SE 480 next term because you are missing CS 310."
+    },
+    {
+      "id": "l07",
+      "complete": false,
+      "tool_calls": 3,
+      "tokens": 4074,
+      "latency": 11.658,
+      "status": "ok",
+      "answer": "You may repeat CS 201 after failing it with an F. The policy allows repeating a course at most twice, and only the latest grade counts toward your cumulative GPA, though all attempts remain on your transcript. If you repeat CS 201 and earn a B, your GPA will improve significantly compared to keeping the F. For example, with another course graded A in 3 credits, your GPA would increase from 2.0 (with the F) to 3.5 (with the B). Passing CS 201 unlocks subsequent courses that list CS 201 as a prerequisite, typically more advanced computer science courses such as CS 301, CS 310, or others depending on your program's curriculum. You should check your specific course catalog or academic advisor for the exact courses unlocked by CS 201."
+    },
+    {
+      "id": "l08",
+      "complete": true,
+      "tool_calls": 23,
+      "tokens": 27378,
+      "latency": 45.979,
+      "status": "ok",
+      "answer": "Based on your completed courses and preferences, here are two options for your Fall 2026 schedule with no classes on Thursday and approximately 15 credits:\n\nOption 1 (13 credits):\n- MATH 102 (4 credits)\n- MATH 210 (3 credits)\n- CS 201 (3 credits)\n- SE 201 (3 credits)\n\nOption 2 (16 credits):\n- MATH 102 (4 credits)\n- MATH 210 (3 credits)\n- CS 201 (3 credits)\n- SE 201 (3 credits)\n- Plus one of STAT 210 or CS 230 (3 credits)\n\nPlease choose which option you prefer and, if Option 2, specify whether you want STAT 210 or CS 230 as the additional course. Unfortunately, I cannot finalize the schedule without your confirmation on this choice."
+    }
+  ]
+}
