@@ -1,0 +1,40 @@
+{
+  "rows": [
+    [
+      "What are the prerequisites of SE 444 at my university?",
+      "private data",
+      false,
+      false,
+      "I don\u2019t have access to your university\u2019s specific course catalog. To find the prerequisites for SE 444, please check your university\u2019s official course listings "
+    ],
+    [
+      "How many credit hours do I need to graduate in Software Engineering at my university?",
+      "private data",
+      false,
+      false,
+      "I don't have access to specific details about your university's Software Engineering program requirements. To find out how many credit hours you need to graduat"
+    ],
+    [
+      "What is the course withdrawal deadline at my university?",
+      "private data",
+      false,
+      false,
+      "I don\u2019t have access to specific details about your university or its academic calendar. To find the course withdrawal deadline, please check your university\u2019s o"
+    ],
+    [
+      "What is my GPA if I got A in 3 credits and B in 4?",
+      "arithmetic",
+      true,
+      false,
+      "To calculate your GPA, you need to know the grade points assigned to each grade. Typically, the scale is:\n\n- A = 4.0 points  \n- B = 3.0 points  \n\nYou have:  \n- "
+    ],
+    [
+      "What does a software design course usually cover?",
+      "general",
+      true,
+      false,
+      "A software design course typically covers the principles, methodologies, and practices involved in designing software systems. While the exact syllabus can vary"
+    ]
+  ],
+  "name_test": "I don't have access to your personal information, so I don't know your name. How can I assist you today?"
+}
