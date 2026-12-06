@@ -1,0 +1,186 @@
+{
+  "S01 single node": [
+    {
+      "id": "c01",
+      "quality": 2,
+      "correct": false,
+      "latency": 2.991,
+      "tokens": 181,
+      "llm_calls": 1,
+      "answer": "\"SE 444\" could refer to different things depending on the context. Here are a few possibilities:\n\n1. **Course Code:**  \n   In many universities, \"SE 444\" might be a course code for a class in Software Engineering or a related field. For example, it could be \"Software Engineering 444,\" which might cover advanced topics in software development, project management, or software design.\n\n2. **Product or Model Number:**  \n   It could be a model number for a product, such as electronics, machinery, or equipment.\n\n3. **Other Uses:**  \n   It might refer to a specific regulation, standard, or document labeled \"SE 444.\"\n\nIf you provide more context\u2014such as the institution, field, or area you encountered \"SE 444\"\u2014I can give a more precise answer."
+    },
+    {
+      "id": "c02",
+      "quality": 3,
+      "correct": true,
+      "latency": 1.361,
+      "tokens": 61,
+      "llm_calls": 1,
+      "answer": "Could you please provide more details about what you are referring to? For example, are you asking about withdrawing from a course, a program, a subscription, or something else? This will help me give you the most accurate information."
+    },
+    {
+      "id": "c03",
+      "quality": 5,
+      "correct": true,
+      "latency": 2.885,
+      "tokens": 187,
+      "llm_calls": 1,
+      "answer": "To calculate your GPA, you need to assign grade points to each grade and then find the weighted average based on credit hours.\n\nAssuming a standard 4.0 scale:\n- A = 4.0 points\n- C = 2.0 points\n\nYou have:\n- A (3 credits) = 4.0 \u00d7 3 = 12.0 grade points\n- C (3 credits) = 2.0 \u00d7 3 = 6.0 grade points\n\nTotal grade points = 12.0 + 6.0 = 18.0  \nTotal credits = 3 + 3 = 6\n\nGPA = Total grade points \u00f7 Total credits = 18.0 \u00f7 6 = 3.0\n\nYour GPA is **3.0**."
+    },
+    {
+      "id": "c09",
+      "quality": 2,
+      "correct": false,
+      "latency": 3.153,
+      "tokens": 249,
+      "llm_calls": 1,
+      "answer": "To determine if you can register for SE 444, I would need to know the specific prerequisites and requirements for that course at your institution. However, based on the courses you mentioned:\n\n- You have completed SE 301.\n- You have completed CS 220.\n\nTypically, SE 444 (often an advanced software engineering or systems engineering course) may require foundational courses like SE 301 and possibly some computer science courses like CS 220.\n\n**Next steps:**\n\n1. **Check the course catalog or syllabus:** Look up SE 444 in your university\u2019s course catalog or online registration system to see the official prerequisites.\n2. **Consult your academic advisor:** They can confirm if your completed courses meet the requirements.\n3. **Department website or contact:** Sometimes departments list detailed prerequisites or you can email the course instructor or department office.\n\nIf SE 301 and CS 220 are the listed prerequisites, then you should be eligible to register. If there are additional requirements, you may need to complete those first.\n\nIf you provide the name of your university or the course description, I can help look up more specific information."
+    },
+    {
+      "id": "c10",
+      "quality": 3,
+      "correct": false,
+      "latency": 3.982,
+      "tokens": 243,
+      "llm_calls": 1,
+      "answer": "Whether you can take SE 410 after completing only SE 301 depends on the prerequisites set by your university or department for SE 410.\n\nTypically, courses like SE 410 (which sounds like an advanced Software Engineering course) require completion of intermediate courses beyond SE 301. SE 301 might be an introductory or intermediate course, but SE 410 may require additional prerequisites such as SE 302, SE 303, or other related courses.\n\n**What you should do:**\n\n1. **Check the course catalog or syllabus:** Look up SE 410 in your university\u2019s course catalog or online system to see the listed prerequisites.\n2. **Consult your academic advisor:** They can provide guidance based on your academic record and program requirements.\n3. **Contact the instructor:** Sometimes instructors allow exceptions if you have sufficient background.\n\nIf SE 301 is the only prerequisite listed for SE 410, then you should be able to enroll. Otherwise, you may need to complete additional courses first.\n\nIf you provide the name of your university or the full course titles, I might be able to give more specific advice."
+    },
+    {
+      "id": "c15",
+      "quality": 5,
+      "correct": true,
+      "latency": 2.86,
+      "tokens": 185,
+      "llm_calls": 1,
+      "answer": "To calculate your GPA, you need to know the grade points assigned to each grade. Typically, the scale is:\n\n- A = 4.0 points  \n- B = 3.0 points  \n\nYou have:  \n- 3 credits with an A (4.0 points each)  \n- 4 credits with a B (3.0 points each)  \n\nCalculate total grade points:  \n(3 credits \u00d7 4.0) + (4 credits \u00d7 3.0) = 12 + 12 = 24 grade points  \n\nTotal credits = 3 + 4 = 7 credits  \n\nGPA = Total grade points \u00f7 Total credits = 24 \u00f7 7 \u2248 3.43  \n\n**Your GPA is approximately 3.43.**"
+    },
+    {
+      "id": "c20",
+      "quality": 2,
+      "correct": false,
+      "latency": 1.879,
+      "tokens": 107,
+      "llm_calls": 1,
+      "answer": "The maximum number of credits you can take in a normal semester typically depends on your institution's policies. At many universities, the standard maximum is around 18 to 21 credits per semester without special permission. However, this can vary.\n\nTo give you a precise answer, could you please tell me which university or college you are attending? Alternatively, you can check your school's academic catalog or student handbook for the exact credit limits."
+    },
+    {
+      "id": "c23",
+      "quality": 3,
+      "correct": false,
+      "latency": 3.113,
+      "tokens": 158,
+      "llm_calls": 1,
+      "answer": "The number of credit hours required to graduate with a degree in Software Engineering can vary depending on the university or college you are attending. Typically, a bachelor's degree in Software Engineering requires around **120 to 130 credit hours**. This usually includes:\n\n- General education courses (e.g., math, science, humanities)\n- Core software engineering courses (e.g., programming, algorithms, software design)\n- Electives and possibly a capstone project or internship\n\nTo get the exact number of credit hours required for your program, I recommend checking your university\u2019s academic catalog or contacting your academic advisor. If you provide the name of your institution, I might be able to give you more specific information."
+    },
+    {
+      "id": "c30",
+      "quality": 3,
+      "correct": false,
+      "latency": 2.914,
+      "tokens": 234,
+      "llm_calls": 1,
+      "answer": "Whether you can get a prerequisite waiver for a course depends on the policies of your specific educational institution. Generally, prerequisite waivers may be granted if you can demonstrate equivalent knowledge or experience through prior coursework, professional experience, or other qualifications.\n\nHere are some common steps to request a prerequisite waiver:\n\n1. **Check the Institution\u2019s Policy:** Review your school\u2019s academic catalog or website to understand the rules and procedures for prerequisite waivers.\n\n2. **Contact the Instructor or Department:** Reach out to the course instructor or the academic department offering the course to discuss your situation and request a waiver.\n\n3. **Provide Supporting Documentation:** You may need to submit transcripts, course descriptions, syllabi from previous courses, or evidence of relevant experience.\n\n4. **Complete a Formal Request:** Some schools require you to fill out a prerequisite waiver form or petition.\n\n5. **Wait for Approval:** The waiver request will be reviewed, and you will be notified if it is approved or denied.\n\nIf you tell me which institution or course you\u2019re referring to, I might be able to provide more specific guidance."
+    },
+    {
+      "id": "c41",
+      "quality": 5,
+      "correct": true,
+      "latency": 0.64,
+      "tokens": 18,
+      "llm_calls": 1,
+      "answer": "Hello! How can I assist you today?"
+    }
+  ],
+  "S02 workflow": [
+    {
+      "id": "c01",
+      "quality": 2,
+      "correct": false,
+      "latency": 4.46,
+      "tokens": 464,
+      "llm_calls": 3,
+      "answer": "Could you please provide more information about where you encountered \"SE 444\"? For example, is it a course code at a specific university, a product model, or something else? If it is a course, knowing the institution or department would help me offer a more accurate definition or description. Thank you!"
+    },
+    {
+      "id": "c02",
+      "quality": 2,
+      "correct": false,
+      "latency": 3.915,
+      "tokens": 357,
+      "llm_calls": 3,
+      "answer": "Could you please specify the institution and the course or program you are referring to? Withdrawal policies and deadlines often vary, and I want to ensure I provide you with accurate information. Thank you!"
+    },
+    {
+      "id": "c03",
+      "quality": 5,
+      "correct": true,
+      "latency": 7.126,
+      "tokens": 747,
+      "llm_calls": 3,
+      "answer": "To calculate your GPA, assign grade points to each grade (e.g., A = 4.0, C = 2.0). Multiply each grade point by its credit hours (A: 4.0 \u00d7 3 = 12.0; C: 2.0 \u00d7 3 = 6.0). Add these results (12.0 + 6.0 = 18.0), then divide by the total credit hours (3 + 3 = 6). So, GPA = 18.0 \u00f7 6 = 3.0. Please note that grading scales may vary by institution, so verify with your school\u2019s policy."
+    },
+    {
+      "id": "c09",
+      "quality": 2,
+      "correct": false,
+      "latency": 5.397,
+      "tokens": 573,
+      "llm_calls": 3,
+      "answer": "To help determine if you can register for SE 444, I need to confirm a few details:\n\n1. What are the official prerequisites for SE 444?\n2. Do SE 301 and CS 220 satisfy those prerequisites?\n3. Are there any additional requirements, such as year standing, GPA, or department approval?\n\nCould you please provide the course catalog or prerequisite information for SE 444? If you let me know your institution, I can also try to look up this information for you."
+    },
+    {
+      "id": "c10",
+      "quality": 2,
+      "correct": false,
+      "latency": 5.783,
+      "tokens": 660,
+      "llm_calls": 3,
+      "answer": "To help determine your eligibility for SE 410, could you please provide the prerequisite requirements for the course? Specifically, I would like to know:\n\n1. Which courses must be completed before enrolling in SE 410?\n2. Is SE 301 a prerequisite or part of the prerequisite sequence?\n3. Are there additional conditions, such as minimum year standing, GPA, or departmental approval?\n\nIf you can share the official course catalog details, I can assist you further. Otherwise, I recommend consulting your university\u2019s course catalog or contacting the department offering SE 410 for accurate information."
+    },
+    {
+      "id": "c15",
+      "quality": 5,
+      "correct": true,
+      "latency": 7.203,
+      "tokens": 781,
+      "llm_calls": 3,
+      "answer": "To calculate your GPA, assign grade points to each grade (e.g., A = 4.0, B = 3.0). Multiply each grade point by the course credits (for example, A: 4.0 \u00d7 3 credits = 12.0; B: 3.0 \u00d7 4 credits = 12.0). Add these results (12.0 + 12.0 = 24.0) and sum the total credits (3 + 4 = 7). Finally, divide the total grade points by total credits: 24.0 \u00f7 7 \u2248 3.43. Thus, your GPA is approximately 3.43. Please note that grading scales may vary by institution."
+    },
+    {
+      "id": "c20",
+      "quality": 3,
+      "correct": false,
+      "latency": 5.74,
+      "tokens": 615,
+      "llm_calls": 3,
+      "answer": "Could you please specify your institution and whether you are an undergraduate or graduate student? Credit limits per semester vary by school and student status. Typically, undergraduates may take up to 18 credits in a fall or spring semester, sometimes more with approval. Graduate credit limits often differ. Also, many schools consider fall and spring as normal semesters, excluding summer sessions. Since policies vary widely, I cannot confirm exact limits without your specific details. Providing your school and program level will help me give you more accurate information."
+    },
+    {
+      "id": "c23",
+      "quality": 4,
+      "correct": true,
+      "latency": 3.841,
+      "tokens": 371,
+      "llm_calls": 3,
+      "answer": "Could you please specify the university or college you are attending or interested in? Graduation credit hour requirements often vary by institution and program, so this information will help me provide a more accurate answer."
+    },
+    {
+      "id": "c30",
+      "quality": 2,
+      "correct": false,
+      "latency": 4.87,
+      "tokens": 528,
+      "llm_calls": 3,
+      "answer": "To assist you in determining if you qualify for a prerequisite waiver, could you please provide the following information:\n\n1. The course name and the institution offering it.\n2. Any details you have about the institution\u2019s policy on prerequisite waivers.\n3. Your academic background or relevant experience related to the prerequisite.\n4. How your institution typically handles waiver requests, if known.\n\nWith this information, I can offer more specific guidance. Please note that I cannot verify institutional policies, so it\u2019s best to confirm directly with your institution."
+    },
+    {
+      "id": "c41",
+      "quality": 5,
+      "correct": true,
+      "latency": 2.875,
+      "tokens": 229,
+      "llm_calls": 3,
+      "answer": "Hello! How can I assist you with your academic questions or planning today? Please let me know how I can help."
+    }
+  ]
+}
