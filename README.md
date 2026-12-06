@@ -58,3 +58,38 @@ python run.py
 ```
 
 After each stage: `git tag stage-NN && git push --tags`.
+
+## Use case A: Intelligent Academic Advisor — where each stage lives
+
+Every piece of code is tagged with a comment `# MXX SYY` (milestone, stage). Data is synthetic (`data/README.md`).
+
+| Stage | Main code | Test | Experiment |
+|---|---|---|---|
+| M01 S01 single node | `build_single_node_graph`, `call_model` | `test_stage01` | `s01_baseline` |
+| M01 S02 workflow | `build_sequential_graph`, `analyze/generate/review` | `test_stage02` | `s02_workflow` |
+| M01 S03 routing | `classify`, `route_by_intent`, `build_routed_graph(3)` | `test_stage03` | `s03_routing` |
+| M01 S04 tools | `app/tools.py`, `make_agent`, `build_routed_graph(4)` | `test_stage04` | `s04_tools` |
+| M01 S05 ReAct loop | `build_react_graph`, `invoke_with_budget`, timetable tools | `test_stage05` | `s05_loop` |
+| M02 S06 short-term memory | checkpointer, `recent_messages`, SQLite in `run.py` | `test_stage06` | `s06_memory` |
+| M02 S07 long-term memory | `Context`, `load_profile`, `remember`, `/forget` | `test_stage07` | `s07_long_term` |
+| M02 S08 RAG | `app/rag.py`, `retrieve`, `grounded_answer`, `search_policies` | `test_stage08` | `s08_rag` |
+| M02 S09 planning | `app/planning.py` | `test_stage09` | `s09_planning` |
+| M02 S10 hybrid | `build_graph(version=...)`, `classify_complexity`, workflow/planner subgraphs | `test_stage10` | `s10_architectures` |
+| M03 S11 human oversight | write tools, `approval` + `interrupt()`, approvals in `run.py` | `test_stage11` | `s11_approvals` |
+| M03 S12 monitoring | `app/monitor.py`, `eval/summary.py` | `test_stage12` | `s12_monitoring` |
+| M03 S13 evaluation | `eval/testset.jsonl`, `eval/run_eval.py`, `eval/failure_analysis.py` | `test_stage13` | `s13_evaluation` |
+| M04 S14 security | `app/guards.py`, `eval/attacks.jsonl`, `eval/attacks.py` | `test_stage14` | `s14_security` |
+| M04 S15 reflection | `app/reflection.py` | `test_stage15` | `s15_reflection` |
+| M04 S16 self-improvement | `config/`, `app/config.py`, `improve/graph.py`, `improve/run_cycle.py` | `test_stage16` | `s16_cycles` |
+
+```bash
+conda activate mai580
+pytest -m "not llm"                              # offline checks (no API key needed)
+pytest                                           # everything (needs a valid OPENAI_API_KEY)
+python run.py                                    # chat (SQLite memory, approvals, tracing)
+python -m eval.experiments.run_all M1 M2 M3 M4   # experiments -> eval/results/sNN.md
+python -m improve.run_cycle                      # one Stage 16 improvement cycle (you approve)
+python -m eval.summary                           # trace summary
+```
+
+Notes per milestone: `notes/M1.md … M4.md`; diagrams: `notes/diagrams.md`.

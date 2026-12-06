@@ -1,0 +1,575 @@
+{
+  "day_codes": {
+    "U": "Sunday",
+    "M": "Monday",
+    "T": "Tuesday",
+    "W": "Wednesday",
+    "R": "Thursday"
+  },
+  "terms": {
+    "Fall 2026": [
+      {
+        "code": "MATH 101",
+        "section": "01",
+        "days": "UTR",
+        "start": "08:00",
+        "end": "09:15",
+        "instructor": "Staff 1",
+        "seats_left": 0
+      },
+      {
+        "code": "MATH 102",
+        "section": "01",
+        "days": "MW",
+        "start": "08:00",
+        "end": "09:15",
+        "instructor": "Staff 2",
+        "seats_left": 7
+      },
+      {
+        "code": "MATH 210",
+        "section": "01",
+        "days": "UT",
+        "start": "13:00",
+        "end": "14:15",
+        "instructor": "Staff 3",
+        "seats_left": 14
+      },
+      {
+        "code": "STAT 210",
+        "section": "01",
+        "days": "MW",
+        "start": "11:00",
+        "end": "12:15",
+        "instructor": "Staff 4",
+        "seats_left": 21
+      },
+      {
+        "code": "ENGL 101",
+        "section": "01",
+        "days": "UT",
+        "start": "09:30",
+        "end": "10:45",
+        "instructor": "Staff 5",
+        "seats_left": 28
+      },
+      {
+        "code": "CS 101",
+        "section": "01",
+        "days": "MW",
+        "start": "09:30",
+        "end": "10:45",
+        "instructor": "Staff 6",
+        "seats_left": 4
+      },
+      {
+        "code": "CS 102",
+        "section": "01",
+        "days": "UT",
+        "start": "11:00",
+        "end": "12:15",
+        "instructor": "Staff 7",
+        "seats_left": 11
+      },
+      {
+        "code": "CS 201",
+        "section": "01",
+        "days": "MW",
+        "start": "13:00",
+        "end": "14:15",
+        "instructor": "Staff 1",
+        "seats_left": 18
+      },
+      {
+        "code": "CS 220",
+        "section": "01",
+        "days": "UT",
+        "start": "14:30",
+        "end": "15:45",
+        "instructor": "Staff 2",
+        "seats_left": 25
+      },
+      {
+        "code": "CS 230",
+        "section": "01",
+        "days": "MW",
+        "start": "14:30",
+        "end": "15:45",
+        "instructor": "Staff 3",
+        "seats_left": 1
+      },
+      {
+        "code": "CS 310",
+        "section": "01",
+        "days": "UT",
+        "start": "09:30",
+        "end": "10:45",
+        "instructor": "Staff 4",
+        "seats_left": 8
+      },
+      {
+        "code": "CS 330",
+        "section": "01",
+        "days": "MW",
+        "start": "11:00",
+        "end": "12:15",
+        "instructor": "Staff 6",
+        "seats_left": 22
+      },
+      {
+        "code": "SE 201",
+        "section": "01",
+        "days": "UT",
+        "start": "08:00",
+        "end": "09:15",
+        "instructor": "Staff 7",
+        "seats_left": 29
+      },
+      {
+        "code": "SE 301",
+        "section": "01",
+        "days": "MW",
+        "start": "09:30",
+        "end": "10:45",
+        "instructor": "Staff 1",
+        "seats_left": 5
+      },
+      {
+        "code": "SE 310",
+        "section": "01",
+        "days": "MW",
+        "start": "13:00",
+        "end": "14:15",
+        "instructor": "Staff 2",
+        "seats_left": 12
+      },
+      {
+        "code": "SE 330",
+        "section": "01",
+        "days": "R",
+        "start": "13:00",
+        "end": "15:45",
+        "instructor": "Staff 4",
+        "seats_left": 26
+      },
+      {
+        "code": "SE 410",
+        "section": "01",
+        "days": "UT",
+        "start": "14:30",
+        "end": "15:45",
+        "instructor": "Staff 6",
+        "seats_left": 9
+      },
+      {
+        "code": "SE 444",
+        "section": "01",
+        "days": "UT",
+        "start": "14:30",
+        "end": "15:45",
+        "instructor": "Staff 1",
+        "seats_left": 23
+      },
+      {
+        "code": "SE 480",
+        "section": "01",
+        "days": "MW",
+        "start": "16:00",
+        "end": "17:15",
+        "instructor": "Staff 3",
+        "seats_left": 6
+      },
+      {
+        "code": "SE 490",
+        "section": "01",
+        "days": "R",
+        "start": "09:00",
+        "end": "11:45",
+        "instructor": "Staff 4",
+        "seats_left": 13
+      },
+      {
+        "code": "SE 491",
+        "section": "01",
+        "days": "R",
+        "start": "09:00",
+        "end": "11:45",
+        "instructor": "Staff 5",
+        "seats_left": 20
+      }
+    ],
+    "Spring 2027": [
+      {
+        "code": "MATH 101",
+        "section": "01",
+        "days": "UTR",
+        "start": "08:00",
+        "end": "09:15",
+        "instructor": "Staff 1",
+        "seats_left": 0
+      },
+      {
+        "code": "MATH 102",
+        "section": "01",
+        "days": "MW",
+        "start": "08:00",
+        "end": "09:15",
+        "instructor": "Staff 2",
+        "seats_left": 7
+      },
+      {
+        "code": "MATH 210",
+        "section": "01",
+        "days": "UT",
+        "start": "13:00",
+        "end": "14:15",
+        "instructor": "Staff 3",
+        "seats_left": 14
+      },
+      {
+        "code": "STAT 210",
+        "section": "01",
+        "days": "MW",
+        "start": "11:00",
+        "end": "12:15",
+        "instructor": "Staff 4",
+        "seats_left": 21
+      },
+      {
+        "code": "ENGL 101",
+        "section": "01",
+        "days": "UT",
+        "start": "09:30",
+        "end": "10:45",
+        "instructor": "Staff 5",
+        "seats_left": 28
+      },
+      {
+        "code": "CS 101",
+        "section": "01",
+        "days": "MW",
+        "start": "09:30",
+        "end": "10:45",
+        "instructor": "Staff 6",
+        "seats_left": 4
+      },
+      {
+        "code": "CS 102",
+        "section": "01",
+        "days": "UT",
+        "start": "11:00",
+        "end": "12:15",
+        "instructor": "Staff 7",
+        "seats_left": 11
+      },
+      {
+        "code": "CS 201",
+        "section": "01",
+        "days": "MW",
+        "start": "13:00",
+        "end": "14:15",
+        "instructor": "Staff 1",
+        "seats_left": 18
+      },
+      {
+        "code": "CS 220",
+        "section": "01",
+        "days": "UT",
+        "start": "14:30",
+        "end": "15:45",
+        "instructor": "Staff 2",
+        "seats_left": 25
+      },
+      {
+        "code": "CS 230",
+        "section": "01",
+        "days": "MW",
+        "start": "14:30",
+        "end": "15:45",
+        "instructor": "Staff 3",
+        "seats_left": 1
+      },
+      {
+        "code": "CS 320",
+        "section": "01",
+        "days": "UT",
+        "start": "09:30",
+        "end": "10:45",
+        "instructor": "Staff 5",
+        "seats_left": 15
+      },
+      {
+        "code": "CS 330",
+        "section": "01",
+        "days": "MW",
+        "start": "11:00",
+        "end": "12:15",
+        "instructor": "Staff 6",
+        "seats_left": 22
+      },
+      {
+        "code": "SE 201",
+        "section": "01",
+        "days": "UT",
+        "start": "08:00",
+        "end": "09:15",
+        "instructor": "Staff 7",
+        "seats_left": 29
+      },
+      {
+        "code": "SE 301",
+        "section": "01",
+        "days": "MW",
+        "start": "09:30",
+        "end": "10:45",
+        "instructor": "Staff 1",
+        "seats_left": 5
+      },
+      {
+        "code": "SE 320",
+        "section": "01",
+        "days": "MW",
+        "start": "13:00",
+        "end": "14:15",
+        "instructor": "Staff 3",
+        "seats_left": 19
+      },
+      {
+        "code": "SE 401",
+        "section": "01",
+        "days": "UT",
+        "start": "11:00",
+        "end": "12:15",
+        "instructor": "Staff 5",
+        "seats_left": 2
+      },
+      {
+        "code": "SE 420",
+        "section": "01",
+        "days": "MW",
+        "start": "14:30",
+        "end": "15:45",
+        "instructor": "Staff 7",
+        "seats_left": 16
+      },
+      {
+        "code": "SE 450",
+        "section": "01",
+        "days": "UT",
+        "start": "13:00",
+        "end": "14:15",
+        "instructor": "Staff 2",
+        "seats_left": 30
+      },
+      {
+        "code": "SE 490",
+        "section": "01",
+        "days": "R",
+        "start": "09:00",
+        "end": "11:45",
+        "instructor": "Staff 4",
+        "seats_left": 13
+      },
+      {
+        "code": "SE 491",
+        "section": "01",
+        "days": "R",
+        "start": "09:00",
+        "end": "11:45",
+        "instructor": "Staff 5",
+        "seats_left": 20
+      }
+    ],
+    "Fall 2027": [
+      {
+        "code": "MATH 101",
+        "section": "01",
+        "days": "UTR",
+        "start": "08:00",
+        "end": "09:15",
+        "instructor": "Staff 1",
+        "seats_left": 0
+      },
+      {
+        "code": "MATH 102",
+        "section": "01",
+        "days": "MW",
+        "start": "08:00",
+        "end": "09:15",
+        "instructor": "Staff 2",
+        "seats_left": 7
+      },
+      {
+        "code": "MATH 210",
+        "section": "01",
+        "days": "UT",
+        "start": "13:00",
+        "end": "14:15",
+        "instructor": "Staff 3",
+        "seats_left": 14
+      },
+      {
+        "code": "STAT 210",
+        "section": "01",
+        "days": "MW",
+        "start": "11:00",
+        "end": "12:15",
+        "instructor": "Staff 4",
+        "seats_left": 21
+      },
+      {
+        "code": "ENGL 101",
+        "section": "01",
+        "days": "UT",
+        "start": "09:30",
+        "end": "10:45",
+        "instructor": "Staff 5",
+        "seats_left": 28
+      },
+      {
+        "code": "CS 101",
+        "section": "01",
+        "days": "MW",
+        "start": "09:30",
+        "end": "10:45",
+        "instructor": "Staff 6",
+        "seats_left": 4
+      },
+      {
+        "code": "CS 102",
+        "section": "01",
+        "days": "UT",
+        "start": "11:00",
+        "end": "12:15",
+        "instructor": "Staff 7",
+        "seats_left": 11
+      },
+      {
+        "code": "CS 201",
+        "section": "01",
+        "days": "MW",
+        "start": "13:00",
+        "end": "14:15",
+        "instructor": "Staff 1",
+        "seats_left": 18
+      },
+      {
+        "code": "CS 220",
+        "section": "01",
+        "days": "UT",
+        "start": "14:30",
+        "end": "15:45",
+        "instructor": "Staff 2",
+        "seats_left": 25
+      },
+      {
+        "code": "CS 230",
+        "section": "01",
+        "days": "MW",
+        "start": "14:30",
+        "end": "15:45",
+        "instructor": "Staff 3",
+        "seats_left": 1
+      },
+      {
+        "code": "CS 310",
+        "section": "01",
+        "days": "UT",
+        "start": "09:30",
+        "end": "10:45",
+        "instructor": "Staff 4",
+        "seats_left": 8
+      },
+      {
+        "code": "CS 330",
+        "section": "01",
+        "days": "MW",
+        "start": "11:00",
+        "end": "12:15",
+        "instructor": "Staff 6",
+        "seats_left": 22
+      },
+      {
+        "code": "SE 201",
+        "section": "01",
+        "days": "UT",
+        "start": "08:00",
+        "end": "09:15",
+        "instructor": "Staff 7",
+        "seats_left": 29
+      },
+      {
+        "code": "SE 301",
+        "section": "01",
+        "days": "MW",
+        "start": "09:30",
+        "end": "10:45",
+        "instructor": "Staff 1",
+        "seats_left": 5
+      },
+      {
+        "code": "SE 310",
+        "section": "01",
+        "days": "MW",
+        "start": "13:00",
+        "end": "14:15",
+        "instructor": "Staff 2",
+        "seats_left": 12
+      },
+      {
+        "code": "SE 330",
+        "section": "01",
+        "days": "R",
+        "start": "13:00",
+        "end": "15:45",
+        "instructor": "Staff 4",
+        "seats_left": 26
+      },
+      {
+        "code": "SE 410",
+        "section": "01",
+        "days": "UT",
+        "start": "14:30",
+        "end": "15:45",
+        "instructor": "Staff 6",
+        "seats_left": 9
+      },
+      {
+        "code": "SE 444",
+        "section": "01",
+        "days": "UT",
+        "start": "14:30",
+        "end": "15:45",
+        "instructor": "Staff 1",
+        "seats_left": 23
+      },
+      {
+        "code": "SE 480",
+        "section": "01",
+        "days": "MW",
+        "start": "16:00",
+        "end": "17:15",
+        "instructor": "Staff 3",
+        "seats_left": 6
+      },
+      {
+        "code": "SE 490",
+        "section": "01",
+        "days": "R",
+        "start": "09:00",
+        "end": "11:45",
+        "instructor": "Staff 4",
+        "seats_left": 13
+      },
+      {
+        "code": "SE 491",
+        "section": "01",
+        "days": "R",
+        "start": "09:00",
+        "end": "11:45",
+        "instructor": "Staff 5",
+        "seats_left": 20
+      }
+    ]
+  }
+}

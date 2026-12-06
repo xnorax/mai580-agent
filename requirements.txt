@@ -6,3 +6,4 @@ langgraph-checkpoint==4.2.0
 langgraph-checkpoint-sqlite
 python-dotenv
 pytest
+numpy                      # M02 S08: InMemoryVectorStore similarity search

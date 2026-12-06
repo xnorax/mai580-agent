@@ -1,0 +1,304 @@
+{
+  "MATH 101": {
+    "title": "Calculus I",
+    "credits": 4,
+    "prerequisites": [],
+    "offered": [
+      "Fall",
+      "Spring"
+    ],
+    "description": "Limits, derivatives, and integrals of one variable."
+  },
+  "MATH 102": {
+    "title": "Calculus II",
+    "credits": 4,
+    "prerequisites": [
+      "MATH 101"
+    ],
+    "offered": [
+      "Fall",
+      "Spring"
+    ],
+    "description": "Integration techniques, sequences, and series."
+  },
+  "MATH 210": {
+    "title": "Linear Algebra",
+    "credits": 3,
+    "prerequisites": [
+      "MATH 101"
+    ],
+    "offered": [
+      "Fall",
+      "Spring"
+    ],
+    "description": "Vectors, matrices, linear systems, and eigenvalues."
+  },
+  "STAT 210": {
+    "title": "Probability and Statistics",
+    "credits": 3,
+    "prerequisites": [
+      "MATH 101"
+    ],
+    "offered": [
+      "Fall",
+      "Spring"
+    ],
+    "description": "Probability, distributions, estimation, and hypothesis testing."
+  },
+  "ENGL 101": {
+    "title": "Academic Writing",
+    "credits": 3,
+    "prerequisites": [],
+    "offered": [
+      "Fall",
+      "Spring"
+    ],
+    "description": "Writing and presenting technical and academic arguments."
+  },
+  "CS 101": {
+    "title": "Introduction to Programming",
+    "credits": 3,
+    "prerequisites": [],
+    "offered": [
+      "Fall",
+      "Spring"
+    ],
+    "description": "Programming fundamentals in Python."
+  },
+  "CS 102": {
+    "title": "Object-Oriented Programming",
+    "credits": 3,
+    "prerequisites": [
+      "CS 101"
+    ],
+    "offered": [
+      "Fall",
+      "Spring"
+    ],
+    "description": "Classes, objects, inheritance, and interfaces in Java."
+  },
+  "CS 201": {
+    "title": "Data Structures",
+    "credits": 3,
+    "prerequisites": [
+      "CS 102"
+    ],
+    "offered": [
+      "Fall",
+      "Spring"
+    ],
+    "description": "Lists, trees, hash tables, graphs, and complexity."
+  },
+  "CS 220": {
+    "title": "Computer Networks",
+    "credits": 3,
+    "prerequisites": [
+      "CS 201"
+    ],
+    "offered": [
+      "Fall",
+      "Spring"
+    ],
+    "description": "Network layers, TCP/IP, routing, and socket programming."
+  },
+  "CS 230": {
+    "title": "Discrete Mathematics",
+    "credits": 3,
+    "prerequisites": [
+      "MATH 101"
+    ],
+    "offered": [
+      "Fall",
+      "Spring"
+    ],
+    "description": "Logic, sets, proofs, combinatorics, and graphs."
+  },
+  "CS 310": {
+    "title": "Algorithms",
+    "credits": 3,
+    "prerequisites": [
+      "CS 201",
+      "CS 230"
+    ],
+    "offered": [
+      "Fall"
+    ],
+    "description": "Design and analysis of algorithms."
+  },
+  "CS 320": {
+    "title": "Operating Systems",
+    "credits": 3,
+    "prerequisites": [
+      "CS 201"
+    ],
+    "offered": [
+      "Spring"
+    ],
+    "description": "Processes, threads, memory, and file systems."
+  },
+  "CS 330": {
+    "title": "Database Systems",
+    "credits": 3,
+    "prerequisites": [
+      "CS 201"
+    ],
+    "offered": [
+      "Fall",
+      "Spring"
+    ],
+    "description": "Relational model, SQL, normalisation, and transactions."
+  },
+  "SE 201": {
+    "title": "Introduction to Software Engineering",
+    "credits": 3,
+    "prerequisites": [
+      "CS 102"
+    ],
+    "offered": [
+      "Fall",
+      "Spring"
+    ],
+    "description": "Software processes, teamwork, and version control."
+  },
+  "SE 301": {
+    "title": "Software Design",
+    "credits": 3,
+    "prerequisites": [
+      "CS 102"
+    ],
+    "offered": [
+      "Fall",
+      "Spring"
+    ],
+    "description": "Design principles, UML, and design patterns."
+  },
+  "SE 310": {
+    "title": "Software Requirements Engineering",
+    "credits": 3,
+    "prerequisites": [
+      "SE 201"
+    ],
+    "offered": [
+      "Fall"
+    ],
+    "description": "Eliciting, specifying, and validating requirements."
+  },
+  "SE 320": {
+    "title": "Software Testing and Quality Assurance",
+    "credits": 3,
+    "prerequisites": [
+      "SE 301"
+    ],
+    "offered": [
+      "Spring"
+    ],
+    "description": "Unit, integration, and system testing; quality metrics."
+  },
+  "SE 330": {
+    "title": "Human-Computer Interaction",
+    "credits": 3,
+    "prerequisites": [
+      "SE 201"
+    ],
+    "offered": [
+      "Fall"
+    ],
+    "description": "Usability, interaction design, and user studies."
+  },
+  "SE 401": {
+    "title": "Software Project Management",
+    "credits": 3,
+    "prerequisites": [
+      "SE 310"
+    ],
+    "offered": [
+      "Spring"
+    ],
+    "description": "Estimation, scheduling, risk, and agile management."
+  },
+  "SE 410": {
+    "title": "Software Architecture",
+    "credits": 3,
+    "prerequisites": [
+      "SE 301",
+      "CS 330"
+    ],
+    "offered": [
+      "Fall"
+    ],
+    "description": "Architectural styles, quality attributes, and evaluation."
+  },
+  "SE 420": {
+    "title": "Web Engineering",
+    "credits": 3,
+    "prerequisites": [
+      "SE 301",
+      "CS 330"
+    ],
+    "offered": [
+      "Spring"
+    ],
+    "description": "Full-stack web application development."
+  },
+  "SE 444": {
+    "title": "Software Security",
+    "credits": 3,
+    "prerequisites": [
+      "SE 301",
+      "CS 220"
+    ],
+    "offered": [
+      "Fall"
+    ],
+    "description": "Secure design, common vulnerabilities, and threat modelling."
+  },
+  "SE 450": {
+    "title": "Cloud Computing",
+    "credits": 3,
+    "prerequisites": [
+      "CS 220",
+      "CS 320"
+    ],
+    "offered": [
+      "Spring"
+    ],
+    "description": "Virtualisation, containers, and cloud services."
+  },
+  "SE 480": {
+    "title": "Machine Learning for Software Engineering",
+    "credits": 3,
+    "prerequisites": [
+      "STAT 210",
+      "CS 310"
+    ],
+    "offered": [
+      "Fall"
+    ],
+    "description": "Applying machine learning to software data."
+  },
+  "SE 490": {
+    "title": "Senior Project I",
+    "credits": 3,
+    "prerequisites": [
+      "SE 310",
+      "SE 320"
+    ],
+    "offered": [
+      "Fall",
+      "Spring"
+    ],
+    "description": "Capstone project: proposal, requirements, and design."
+  },
+  "SE 491": {
+    "title": "Senior Project II",
+    "credits": 3,
+    "prerequisites": [
+      "SE 490"
+    ],
+    "offered": [
+      "Fall",
+      "Spring"
+    ],
+    "description": "Capstone project: implementation, testing, and delivery."
+  }
+}

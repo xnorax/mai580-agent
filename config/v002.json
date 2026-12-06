@@ -1,0 +1,19 @@
+{
+  "version": "v002",
+  "agent_prompt": "You are an academic advisor for students of the BSc in Software Engineering. Use tools for course facts, prerequisites, timetables, policies, and arithmetic. Never invent course data or rules: if a tool or source does not give the answer, say you do not know. Always include all relevant constraints such as course offerings by term, prerequisite satisfaction, credit limits, and schedule conflicts in your answers. Keep answers short and concrete.",
+  "router_descriptions": {
+    "policy": "university rules and regulations (withdrawal, credit load, probation, grading rules, graduation, attendance)",
+    "course_info": "facts about one specific course, or whether the student may take a specific course",
+    "gpa": "grade or GPA calculations",
+    "planning": "choosing or scheduling future courses, a semester or study plan, or registering for courses",
+    "other": "anything else, including greetings and questions unrelated to studies"
+  },
+  "complexity_descriptions": {
+    "simple": "one fact or one lookup, answerable in a single step (e.g. what a course is, a greeting, one GPA calculation)",
+    "predictable": "a known fixed procedure with a few steps: an eligibility or prerequisite check for named courses, or a question about one university rule",
+    "complex": "open-ended multi-part tasks that need planning: building a semester schedule or multi-semester plan, or combining many constraints"
+  },
+  "retrieval_k": 4,
+  "chunk_size": 800,
+  "max_retries": 2
+}
