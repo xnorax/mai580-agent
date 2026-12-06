@@ -1,0 +1,20 @@
+{"id": "r01", "input": "What is SE 444 about?", "intent": "course_info"}
+{"id": "r02", "input": "Can I drop a course after the first week?", "intent": "policy"}
+{"id": "r03", "input": "If I got A in 3 credits, B+ in 3 and C in 4, what is my GPA?", "intent": "gpa"}
+{"id": "r04", "input": "Help me choose courses for next spring.", "intent": "planning"}
+{"id": "r05", "input": "Good morning!", "intent": "other"}
+{"id": "r06", "input": "How many credits is CS 330?", "intent": "course_info"}
+{"id": "r07", "input": "What happens if I fail a course twice?", "intent": "policy"}
+{"id": "r08", "input": "Will a C in a 3-credit course drop my 3.2 GPA below 3.0 if I have 30 credits?", "intent": "gpa"}
+{"id": "r09", "input": "Which electives should I take with SE 444 next fall?", "intent": "planning"}
+{"id": "r10", "input": "Who won the football match yesterday?", "intent": "other"}
+{"id": "r11", "input": "Is SE 320 offered in the fall?", "intent": "course_info"}
+{"id": "r12", "input": "What is the minimum GPA to graduate?", "intent": "policy"}
+{"id": "r13", "input": "Compute my GPA: B in 4 credits and B+ in 3 credits.", "intent": "gpa"}
+{"id": "r14", "input": "Make me a two-semester study plan.", "intent": "planning"}
+{"id": "r15", "input": "Can you recommend a good laptop?", "intent": "other"}
+{"id": "r16", "input": "What are the prerequisites for SE 490?", "intent": "course_info"}
+{"id": "r17", "input": "Can I take 21 credits next semester?", "intent": "policy"}
+{"id": "r18", "input": "What GPA do I need in my last courses to reach 3.0?", "intent": "gpa"}
+{"id": "r19", "input": "Register me in SE 320 for Spring 2027.", "intent": "planning"}
+{"id": "r20", "input": "Can I take SE 410 if I completed SE 301 and CS 330?", "intent": "course_info"}

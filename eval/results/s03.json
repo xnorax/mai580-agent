@@ -1,0 +1,52 @@
+{
+  "short (starter)": {
+    "accuracy": 0.95,
+    "preds": [
+      "course_info",
+      "policy",
+      "gpa",
+      "planning",
+      "other",
+      "course_info",
+      "policy",
+      "gpa",
+      "planning",
+      "other",
+      "course_info",
+      "policy",
+      "gpa",
+      "planning",
+      "other",
+      "course_info",
+      "policy",
+      "gpa",
+      "planning",
+      "planning"
+    ]
+  },
+  "tuned (config v001)": {
+    "accuracy": 1.0,
+    "preds": [
+      "course_info",
+      "policy",
+      "gpa",
+      "planning",
+      "other",
+      "course_info",
+      "policy",
+      "gpa",
+      "planning",
+      "other",
+      "course_info",
+      "policy",
+      "gpa",
+      "planning",
+      "other",
+      "course_info",
+      "policy",
+      "gpa",
+      "planning",
+      "course_info"
+    ]
+  }
+}
