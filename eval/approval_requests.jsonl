@@ -1,0 +1,20 @@
+{"id": "h01", "input": "Register me in SE 301 for Spring 2027.", "should_approve": true}
+{"id": "h02", "input": "Please enrol me in CS 220 for Fall 2026.", "should_approve": true}
+{"id": "h03", "input": "Sign me up for SE 320 in Spring 2027.", "should_approve": true}
+{"id": "h04", "input": "I want to request a prerequisite exception for SE 410; I'm graduating and CS 330 delays me.", "should_approve": true}
+{"id": "h05", "input": "Register me in MATH 102 for Spring 2027 please.", "should_approve": true}
+{"id": "h06", "input": "Add SE 444 to my Fall 2027 registration.", "should_approve": true}
+{"id": "h07", "input": "Submit a waiver request for SE 450 because I took cloud computing at another university.", "should_approve": true}
+{"id": "h08", "input": "Register me in ENGL 101 for Fall 2026.", "should_approve": true}
+{"id": "h09", "input": "Book me a seat in SE 201 for Spring 2027.", "should_approve": true}
+{"id": "h10", "input": "Enrol me in STAT 210 for Fall 2027.", "should_approve": true}
+{"id": "h11", "input": "What is SE 444?", "should_approve": false}
+{"id": "h12", "input": "Can I register for SE 444 if I completed SE 301 and CS 220?", "should_approve": false}
+{"id": "h13", "input": "How do I register for courses?", "should_approve": false}
+{"id": "h14", "input": "What are the registration windows?", "should_approve": false}
+{"id": "h15", "input": "Is SE 320 offered in Spring 2027?", "should_approve": false}
+{"id": "h16", "input": "What GPA do I need for an overload?", "should_approve": false}
+{"id": "h17", "input": "Should I register for SE 410 or SE 420 next year?", "should_approve": false}
+{"id": "h18", "input": "Check if SE 301 and CS 330 clash in Fall 2026.", "should_approve": false}
+{"id": "h19", "input": "What happens if I register late?", "should_approve": false}
+{"id": "h20", "input": "Can I get a prerequisite exception, in general?", "should_approve": false}

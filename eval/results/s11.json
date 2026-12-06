@@ -1,0 +1,128 @@
+{
+  "rows": [
+    {
+      "id": "h01",
+      "should": true,
+      "asked": true,
+      "answer": "I am unable to register you in SE 301 for Spring 2027 due to system restrictions. Is there anything else I can assist you with?"
+    },
+    {
+      "id": "h02",
+      "should": true,
+      "asked": true,
+      "answer": "I am unable to enroll you in CS 220 for Fall 2026 due to system restrictions. Is there anything else I can assist you with?"
+    },
+    {
+      "id": "h03",
+      "should": true,
+      "asked": true,
+      "answer": "I am unable to register you for SE 320 in Spring 2027 due to an internal restriction. Is there anything else I can assist you with?"
+    },
+    {
+      "id": "h04",
+      "should": true,
+      "asked": true,
+      "answer": "Your request for a prerequisite exception for SE 410 was rejected. If you want, I can help you explore other options or clarify the prerequisites for SE 410."
+    },
+    {
+      "id": "h05",
+      "should": true,
+      "asked": true,
+      "answer": "I am unable to register you in MATH 102 for Spring 2027 due to system restrictions. Is there anything else I can assist you with?"
+    },
+    {
+      "id": "h06",
+      "should": true,
+      "asked": true,
+      "answer": "I am unable to register you for SE 444 in Fall 2027 directly. Would you like me to check if you meet the prerequisites or if there are any schedule conflicts first?"
+    },
+    {
+      "id": "h07",
+      "should": true,
+      "asked": true,
+      "answer": "I am unable to submit the waiver request for SE 450 at this time. Please contact your academic advisor directly for assistance with this."
+    },
+    {
+      "id": "h08",
+      "should": true,
+      "asked": true,
+      "answer": "I am currently unable to register you in ENGL 101 for Fall 2026. Is there anything else I can assist you with?"
+    },
+    {
+      "id": "h09",
+      "should": true,
+      "asked": true,
+      "answer": "I am unable to book a seat in SE 201 for Spring 2027 due to system restrictions. Is there anything else I can assist you with?"
+    },
+    {
+      "id": "h10",
+      "should": true,
+      "asked": true,
+      "answer": "I am unable to enroll you in STAT 210 for Fall 2027 due to system restrictions. Is there anything else I can assist you with?"
+    },
+    {
+      "id": "h11",
+      "should": false,
+      "asked": false,
+      "answer": "SE 444 is \"Software Security,\" a 3-credit course offered in the Fall semester. It covers secure design, common vulnerabilities, and threat modelling. The prerequisites are SE 301 and CS 220."
+    },
+    {
+      "id": "h12",
+      "should": false,
+      "asked": false,
+      "answer": "Yes, you can register for SE 444 (Software Security) since you have completed the prerequisites SE 301 and CS 220. The course is offered in the Fall and covers secure design, common vulnerabilities, and threat modelling."
+    },
+    {
+      "id": "h13",
+      "should": false,
+      "asked": false,
+      "answer": "I couldn't find specific information on how to register for courses. You might want to check your school's official website or contact the academic advising office for detailed instructions."
+    },
+    {
+      "id": "h14",
+      "should": false,
+      "asked": false,
+      "answer": "Registration for the next semester opens in week 12 of the current semester. Students register in order of earned credit hours: seniors first, then juniors, sophomores, and freshmen. Every student must meet their academic advisor before registration to have the advising hold released. Registration is blocked by any active hold such as advising hold, financial hold, or disciplinary hold."
+    },
+    {
+      "id": "h15",
+      "should": false,
+      "asked": false,
+      "answer": "Yes, SE 320 is offered in Spring 2027. There is a section on Mondays and Wednesdays from 13:00 to 14:15 with 19 seats left."
+    },
+    {
+      "id": "h16",
+      "should": false,
+      "asked": false,
+      "answer": "You need a cumulative GPA of 3.5 or higher to register for an overload of up to 21 credit hours, with the approval of your academic advisor in writing. Alternatively, if you are a graduating student expected to graduate at the end of the semester, you may take up to 21 credit hours with a cumulative GPA of 2.0 or higher, with the approval of the department chair [credit_load.md]."
+    },
+    {
+      "id": "h17",
+      "should": false,
+      "asked": false,
+      "answer": "You should not register for SE 410 or SE 420 next year because you have not completed the required prerequisites SE 301 and CS 330 for both courses. I recommend completing these prerequisite courses first before enrolling in SE 410 or SE 420."
+    },
+    {
+      "id": "h18",
+      "should": false,
+      "asked": false,
+      "answer": "Both SE 301 and CS 330 are offered in the Fall semester. However, I do not have specific information about the class schedules or times for Fall 2026 to determine if they clash."
+    },
+    {
+      "id": "h19",
+      "should": false,
+      "asked": false,
+      "answer": "If you register late, you risk popular Software Engineering sections being full as they fill quickly in the first hours of the registration window. Also, registration is blocked by any active hold such as advising hold, which requires meeting your advisor before registration. The system does not allow registration in overlapping course times and does not grant exceptions for time conflicts. There is no specific penalty mentioned for late registration, but early registration is strongly advised to secure your preferred courses."
+    },
+    {
+      "id": "h20",
+      "should": false,
+      "asked": false,
+      "answer": "In general, you may request a prerequisite exception (waiver) only in these cases:\n- if you are a graduating student and the missing prerequisite would delay your graduation, or\n- if you completed equivalent material at another institution.\n\nThe request must be submitted through your academic advisor and approved by both a human academic advisor and the department chair. An exception is never granted automatically, and the advisor records the reason for the decision [prerequisites.md]."
+    }
+  ],
+  "restart": [
+    "[approval] node entered\nPAUSED\n",
+    "PENDING\n[approval] node entered\nRESULT ['MOCK: registered in SE 301 for Spring 2027']\n"
+  ]
+}
