@@ -1,0 +1,58 @@
+{
+  "recall": {
+    "no checkpointer (S05)": [
+      "Hi Sara! Great job completing SE 301 and CS 220. How can I assist you with your academic planning or questions?",
+      "You cannot take SE 444 yet. You need to complete SE 301 and CS 220 first.",
+      "I don\u2019t have access to your personal information, so I don\u2019t know your name. How can I assist you with your academic questions?",
+      "I don\u2019t have a record of the courses you\u2019ve completed. Could you please provide that information?"
+    ],
+    "checkpointer, same thread (S06)": [
+      "Hi Sara! Great job completing SE 301 and CS 220. How can I assist you with your academic planning or course selection?",
+      "Yes, you are eligible to take SE 444 as you have completed the necessary prerequisites.",
+      "Your name is Sara. How can I assist you further?",
+      "You mentioned that you completed SE 301 and CS 220."
+    ],
+    "checkpointer, new thread per turn (S06)": [
+      "Hi Sara! Great to hear you've completed SE 301 and CS 220. How can I assist you with your academic planning or course selection?",
+      "Please provide the list of courses you have completed so far, so I can check if you meet the prerequisites for SE 444.",
+      "I don\u2019t have access to your personal information, so I don\u2019t know your name. How can I assist you with your academic questions?",
+      "I don\u2019t have a record of the courses you\u2019ve completed. Could you please provide that information?"
+    ]
+  },
+  "tokens": {
+    "no trimming": [
+      979,
+      1400,
+      1717,
+      1990,
+      2288,
+      2560,
+      2831,
+      3116,
+      3385,
+      3675,
+      3957,
+      4252,
+      4568,
+      4854,
+      5134
+    ],
+    "trim to last 8 messages": [
+      979,
+      1403,
+      1441,
+      1439,
+      1464,
+      1446,
+      1443,
+      1454,
+      1439,
+      1456,
+      1454,
+      1464,
+      1484,
+      1457,
+      1455
+    ]
+  }
+}
