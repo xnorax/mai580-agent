@@ -1,0 +1,93 @@
+{
+  "summary": {
+    "runs": 30,
+    "error_rate": 0.033,
+    "latency_p50": 4.555,
+    "latency_p95": 46.936,
+    "mean_cost_usd": 0.00434,
+    "top_tools": [
+      [
+        "check_prerequisites",
+        108
+      ],
+      [
+        "get_course",
+        56
+      ],
+      [
+        "check_schedule_conflicts",
+        21
+      ]
+    ],
+    "routes": {
+      "course_info": 9,
+      "gpa": 5,
+      "other": 2,
+      "policy": 4,
+      "planning": 10
+    },
+    "complexity": {
+      "simple": 14,
+      "predictable": 7,
+      "complex": 9
+    },
+    "slowest_nodes_total_s": [
+      [
+        "planner/executor/agent",
+        202.26
+      ],
+      [
+        "planner/replanner",
+        66.23
+      ],
+      [
+        "remember",
+        28.54
+      ],
+      [
+        "agent/agent",
+        26.23
+      ],
+      [
+        "classify_complexity",
+        24.58
+      ]
+    ],
+    "security_events": {}
+  },
+  "slow": [
+    [
+      "planner/planner",
+      2.232,
+      9
+    ],
+    [
+      "planner/replanner",
+      1.948,
+      34
+    ],
+    [
+      "planner/executor/agent",
+      1.945,
+      104
+    ],
+    [
+      "workflow/compose_answer",
+      1.71,
+      6
+    ],
+    [
+      "agent/agent",
+      1.009,
+      26
+    ]
+  ],
+  "failed": [
+    "c35",
+    "c37",
+    "c40",
+    "x2",
+    "x3",
+    "x6"
+  ]
+}
